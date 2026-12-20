@@ -100,7 +100,7 @@ function EscrowBanner({
         <div className="flex-1 min-w-0">
           <p className="text-sm font-semibold text-green-800">Full Escrow Funded ✓</p>
           <p className="text-xs text-green-600">
-            {formatCurrency(remaining)} securely held · {formatCurrency(Number(contract.releasedAmount))} released so far
+            {formatCurrency(remaining, contract.currency)} securely held · {formatCurrency(Number(contract.releasedAmount), contract.currency)} released so far
           </p>
         </div>
         <ShieldCheck className="w-5 h-5 text-green-500" />
@@ -188,6 +188,7 @@ function MilestoneCard({
   onFundMilestone,
   fundingMilestone,
   actionLoading,
+  currency,
 }: {
   milestone: Milestone;
   index: number;
@@ -200,6 +201,7 @@ function MilestoneCard({
   onFundMilestone: (idx: number) => void;
   fundingMilestone: boolean;
   actionLoading: boolean;
+  currency?: string;
 }) {
   const cfg = MS_CFG[milestone.status] ?? MS_CFG.pending;
   const Icon = cfg.icon;
@@ -228,7 +230,7 @@ function MilestoneCard({
           )}
 
           <div className="flex flex-wrap items-center gap-4 text-xs text-dark-400">
-            <span className="font-semibold text-dark-700">{formatCurrency(milestone.amount)}</span>
+            <span className="font-semibold text-dark-700">{formatCurrency(milestone.amount, currency)}</span>
             {milestone.dueDate && <span>Due: {new Date(milestone.dueDate).toLocaleDateString()}</span>}
             {milestone.startedAt && <span>Started: {new Date(milestone.startedAt).toLocaleDateString()}</span>}
             {milestone.completedAt && <span>Submitted: {new Date(milestone.completedAt).toLocaleDateString()}</span>}
@@ -305,7 +307,7 @@ function MilestoneCard({
         {isPoster && milestone.status === 'completed' && (
           <Button size="xs" variant="success" onClick={() => onApprove(index - 1)} loading={actionLoading}>
             <DollarSign className="w-3 h-3 mr-1" />
-            Release {formatCurrency(milestone.amount)}
+            Release {formatCurrency(milestone.amount, currency)}
           </Button>
         )}
 
@@ -817,7 +819,7 @@ export default function ContractDetailPage() {
       setFundModalOpen(false);
       toast.success(
         'Escrow Funded! 🔒',
-        `${formatCurrency(contract.totalAmount)} is now held securely. The contractor has been notified and can start work.`
+        `${formatCurrency(contract.totalAmount, contract.currency)} is now held securely. The contractor has been notified and can start work.`
       );
     } catch (err: any) {
       toast.error('Failed to fund escrow', err?.response?.data?.message || 'Please try again.');
@@ -838,7 +840,7 @@ export default function ContractDetailPage() {
       const ms = (contract.milestones ?? [])[milestoneIndex];
       toast.success(
         'Milestone Escrow Funded 🔒',
-        `${ms ? formatCurrency(ms.amount) : 'Funds'} locked for "${ms?.title ?? `Milestone ${milestoneIndex + 1}`}". The contractor can now start this milestone.`
+        `${ms ? formatCurrency(ms.amount, contract.currency) : 'Funds'} locked for "${ms?.title ?? `Milestone ${milestoneIndex + 1}`}". The contractor can now start this milestone.`
       );
     } catch (err: any) {
       toast.error('Failed to fund milestone escrow', err?.response?.data?.message || 'Please try again.');
@@ -912,7 +914,7 @@ export default function ContractDetailPage() {
       setApproveModalOpen(false);
       const m = milestones[approveMilestoneIdx];
       track.milestoneApproved({ contractId: contract.id, milestoneIndex: approveMilestoneIdx, amount: m?.amount ?? 0 });
-      toast.success('Payment Released! 💰', `${formatCurrency(m?.amount ?? 0)} sent to contractor.`);
+      toast.success('Payment Released! 💰', `${formatCurrency(m?.amount ?? 0, contract.currency)} sent to contractor.`);
     } catch (err: any) {
       toast.error('Failed to release payment', err?.response?.data?.message || 'Please try again.');
     } finally {
@@ -1141,16 +1143,16 @@ export default function ContractDetailPage() {
             <div className="grid grid-cols-3 gap-4 p-4 bg-gray-50 rounded-xl">
               <div>
                 <p className="text-xs text-dark-400">Contract Value</p>
-                <p className="font-bold text-dark-900">{formatCurrency(contract.totalAmount)}</p>
+                <p className="font-bold text-dark-900">{formatCurrency(contract.totalAmount, contract.currency)}</p>
               </div>
               <div>
                 <p className="text-xs text-dark-400">Released</p>
-                <p className="font-bold text-green-600">{formatCurrency(Number(contract.releasedAmount))}</p>
+                <p className="font-bold text-green-600">{formatCurrency(Number(contract.releasedAmount), contract.currency)}</p>
               </div>
               <div>
                 <p className="text-xs text-dark-400">Remaining in Escrow</p>
                 <p className="font-bold text-dark-700">
-                  {formatCurrency(Math.max(0, Number(contract.escrowAmount) - Number(contract.releasedAmount)))}
+                  {formatCurrency(Math.max(0, Number(contract.escrowAmount) - Number(contract.releasedAmount)), contract.currency)}
                 </p>
               </div>
             </div>
@@ -1178,6 +1180,7 @@ export default function ContractDetailPage() {
                     onFundMilestone={handleFundMilestoneEscrow}
                     fundingMilestone={fundingMilestone}
                     actionLoading={actionLoading}
+                    currency={contract.currency}
                   />
                 ))}
               </div>
@@ -1209,7 +1212,7 @@ export default function ContractDetailPage() {
                   disabled={!contract.escrowFunded}
                 >
                   <DollarSign className="w-4 h-4 mr-2" />
-                  Complete & Release {formatCurrency(contract.totalAmount)}
+                  Complete & Release {formatCurrency(contract.totalAmount, contract.currency)}
                 </Button>
               </div>
             )
@@ -1274,16 +1277,16 @@ export default function ContractDetailPage() {
               <div className="space-y-2 text-sm">
                 <div className="flex justify-between">
                   <span className="text-dark-400">Total Locked</span>
-                  <span className="font-medium">{formatCurrency(Number(contract.escrowAmount))}</span>
+                  <span className="font-medium">{formatCurrency(Number(contract.escrowAmount), contract.currency)}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-dark-400">Released</span>
-                  <span className="font-medium text-green-600">{formatCurrency(Number(contract.releasedAmount))}</span>
+                  <span className="font-medium text-green-600">{formatCurrency(Number(contract.releasedAmount), contract.currency)}</span>
                 </div>
                 <div className="flex justify-between border-t border-gray-100 pt-2">
                   <span className="text-dark-600 font-medium">Remaining</span>
                   <span className="font-bold text-dark-900">
-                    {formatCurrency(Math.max(0, Number(contract.escrowAmount) - Number(contract.releasedAmount)))}
+                    {formatCurrency(Math.max(0, Number(contract.escrowAmount) - Number(contract.releasedAmount)), contract.currency)}
                   </span>
                 </div>
               </div>
@@ -1440,7 +1443,7 @@ export default function ContractDetailPage() {
               </Button>
               <Button onClick={handleFundEscrow} loading={funding}>
                 <Lock className="w-4 h-4 mr-2" />
-                Confirm &amp; Fund {formatCurrency(contract.totalAmount)}
+                Confirm &amp; Fund {formatCurrency(contract.totalAmount, contract.currency)}
               </Button>
             </div>
           ) : (
@@ -1495,7 +1498,7 @@ export default function ContractDetailPage() {
             <div className="flex items-center justify-between bg-brand-50 border border-brand-100 rounded-xl px-5 py-4">
               <div>
                 <p className="text-xs text-brand-500 font-medium uppercase tracking-wide">Amount to Lock</p>
-                <p className="text-2xl font-bold text-dark-900 mt-0.5">{formatCurrency(contract.totalAmount)}</p>
+                <p className="text-2xl font-bold text-dark-900 mt-0.5">{formatCurrency(contract.totalAmount, contract.currency)}</p>
               </div>
               <div className="w-12 h-12 rounded-2xl bg-brand-100 flex items-center justify-center">
                 <Lock className="w-6 h-6 text-brand-600" />
@@ -1555,7 +1558,7 @@ export default function ContractDetailPage() {
                       </div>
                       <div className="flex-1 min-w-0">
                         <p className="text-sm font-semibold text-dark-900 truncate">{ms.title}</p>
-                        <p className="text-xs text-dark-400">{formatCurrency(ms.amount)}</p>
+                        <p className="text-xs text-dark-400">{formatCurrency(ms.amount, contract.currency)}</p>
                       </div>
                       {isApproved ? (
                         <span className="text-xs text-green-600 font-medium flex items-center gap-1 flex-shrink-0">
@@ -1668,7 +1671,7 @@ export default function ContractDetailPage() {
             <Button variant="outline" onClick={() => setApproveModalOpen(false)}>Cancel</Button>
             <Button variant="success" onClick={handleApproveMilestone} loading={approving}>
               <DollarSign className="w-4 h-4 mr-2" />
-              Release {approveMilestone ? formatCurrency(payoutAmount) : ''}
+              Release {approveMilestone ? formatCurrency(payoutAmount, contract.currency) : ''}
             </Button>
           </div>
         }
@@ -1709,15 +1712,15 @@ export default function ContractDetailPage() {
             <div className="bg-gray-50 rounded-xl p-4 space-y-2 text-sm">
               <div className="flex justify-between">
                 <span className="text-dark-500">Milestone Amount</span>
-                <span className="font-medium">{formatCurrency(approveMilestone.amount)}</span>
+                <span className="font-medium">{formatCurrency(approveMilestone.amount, contract.currency)}</span>
               </div>
               <div className="flex justify-between text-dark-400">
                 <span>Platform fee (3.75%)</span>
-                <span>− {formatCurrency(feeAmount)}</span>
+                <span>− {formatCurrency(feeAmount, contract.currency)}</span>
               </div>
               <div className="flex justify-between font-bold text-dark-900 border-t border-gray-200 pt-2">
                 <span>Contractor receives</span>
-                <span className="text-green-600">{formatCurrency(payoutAmount)}</span>
+                <span className="text-green-600">{formatCurrency(payoutAmount, contract.currency)}</span>
               </div>
             </div>
 

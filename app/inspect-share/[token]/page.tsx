@@ -613,6 +613,21 @@ export default function PublicReportPage() {
           </div>
         )}
 
+        {/* Growth CTA — turn every shared report into a signup */}
+        <div className="mb-8 rounded-2xl border border-brand-200 bg-gradient-to-br from-brand-50 to-orange-50 p-6 text-center shadow-sm sm:p-8">
+          <h3 className="text-lg font-bold text-gray-900 sm:text-xl">Create your own inspection reports — free</h3>
+          <p className="mx-auto mt-2 max-w-md text-sm text-gray-600">
+            Capture site photos, generate professional branded reports, and share them with clients in minutes — just like this one.
+          </p>
+          <a
+            href="/register?source=inspect_report&utm_source=inspect_share&utm_medium=web"
+            className="mt-5 inline-flex items-center gap-2 rounded-xl bg-brand-600 px-6 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-brand-700"
+          >
+            Try Biddaro Inspect free &rarr;
+          </a>
+          <p className="mt-2.5 text-xs text-gray-400">No credit card required.</p>
+        </div>
+
         {/* Footer */}
         <div className="text-center text-xs text-gray-400 pb-8">
           <div className="flex items-center justify-center gap-1.5 mb-1">

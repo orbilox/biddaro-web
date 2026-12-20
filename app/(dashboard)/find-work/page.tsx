@@ -146,7 +146,7 @@ function FindWorkJobCard({ job, onBid, hasBid }: JobCardProps) {
             </div>
           </div>
           <div className="text-right flex-shrink-0 ml-2">
-            <p className="text-lg font-bold text-dark-900">{formatCurrency(job.budget)}</p>
+            <p className="text-lg font-bold text-dark-900">{formatCurrency(job.budget, job.currency)}</p>
             <p className="text-xs text-dark-400">Budget</p>
           </div>
         </div>
@@ -294,7 +294,7 @@ function BidModal({ job, open, onClose, onSuccess, isPremium }: BidModalProps) {
         currency: job.currency || 'USD',
         estimatedDays: days ? parseInt(days, 10) : undefined,
       });
-      toast.success('Bid submitted!', `Your bid of ${formatCurrency(parseFloat(amount))} has been sent to the client.`);
+      toast.success('Bid submitted!', `Your bid of ${formatCurrency(parseFloat(amount), job.currency)} has been sent to the client.`);
       onSuccess(job.id);
       onClose();
     } catch (err: any) {
@@ -817,7 +817,7 @@ export default function FindWorkPage() {
                           <span className="flex items-center gap-1">
                             <MapPin className="w-3 h-3" /> {job.location}
                           </span>
-                          <span className="font-semibold text-dark-900">{formatCurrency(job.budget)}</span>
+                          <span className="font-semibold text-dark-900">{formatCurrency(job.budget, job.currency)}</span>
                         </div>
                       </div>
                       <div className="px-4 pb-3 pt-0 flex gap-2">

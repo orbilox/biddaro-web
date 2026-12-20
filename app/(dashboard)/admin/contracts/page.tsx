@@ -17,6 +17,7 @@ import {
 interface AdminContract {
   id: string;
   totalAmount: number;
+  currency?: string;
   status: string;
   escrowFunded: boolean;
   escrowAmount: number;
@@ -30,8 +31,8 @@ interface AdminContract {
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
-function formatCurrency(n: number) {
-  return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0 }).format(n);
+function formatCurrency(n: number, currency = 'USD') {
+  return new Intl.NumberFormat('en-US', { style: 'currency', currency, minimumFractionDigits: 0 }).format(n);
 }
 
 const STATUS_COLORS: Record<string, string> = {
@@ -105,16 +106,16 @@ function ContractDetailModal({ contractId, onClose }: { contractId: string; onCl
           <div className="grid grid-cols-3 gap-3">
             <div className="bg-gray-50 rounded-xl p-3 text-center">
               <p className="text-xs text-gray-400">Total Value</p>
-              <p className="text-lg font-bold text-gray-900">{formatCurrency(contract.totalAmount)}</p>
+              <p className="text-lg font-bold text-gray-900">{formatCurrency(contract.totalAmount, contract.currency)}</p>
             </div>
             <div className="bg-gray-50 rounded-xl p-3 text-center">
               <p className="text-xs text-gray-400">In Escrow</p>
-              <p className="text-lg font-bold text-brand-600">{formatCurrency(contract.escrowAmount)}</p>
+              <p className="text-lg font-bold text-brand-600">{formatCurrency(contract.escrowAmount, contract.currency)}</p>
               {contract.escrowFunded && <p className="text-xs text-green-500 mt-0.5">Funded</p>}
             </div>
             <div className="bg-gray-50 rounded-xl p-3 text-center">
               <p className="text-xs text-gray-400">Released</p>
-              <p className="text-lg font-bold text-green-600">{formatCurrency(contract.releasedAmount)}</p>
+              <p className="text-lg font-bold text-green-600">{formatCurrency(contract.releasedAmount, contract.currency)}</p>
             </div>
           </div>
 
@@ -130,7 +131,7 @@ function ContractDetailModal({ contractId, onClose }: { contractId: string; onCl
                       <span className="text-sm text-gray-700">{m.title}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-sm font-semibold text-gray-800">{formatCurrency(m.amount)}</span>
+                      <span className="text-sm font-semibold text-gray-800">{formatCurrency(m.amount, contract.currency)}</span>
                       <span className={`text-xs px-2 py-0.5 rounded-full ${STATUS_COLORS[m.status] || 'bg-gray-100 text-gray-500'}`}>{m.status || 'pending'}</span>
                     </div>
                   </div>
@@ -150,7 +151,7 @@ function ContractDetailModal({ contractId, onClose }: { contractId: string; onCl
                       <span className={`text-xs font-medium px-2 py-0.5 rounded-full ${tx.type === 'credit' ? 'bg-green-100 text-green-700' : tx.type === 'fee' ? 'bg-orange-100 text-orange-700' : 'bg-gray-100 text-gray-600'}`}>{tx.type}</span>
                       <span className="text-xs text-gray-500 ml-2">{tx.description}</span>
                     </div>
-                    <span className="text-sm font-bold text-gray-800">{formatCurrency(tx.amount)}</span>
+                    <span className="text-sm font-bold text-gray-800">{formatCurrency(tx.amount, contract.currency)}</span>
                   </div>
                 ))}
               </div>
@@ -283,10 +284,10 @@ export default function AdminContractsPage() {
                         {c.status}
                       </span>
                     </td>
-                    <td className="px-4 py-3.5 text-sm font-semibold text-gray-800">{formatCurrency(c.totalAmount)}</td>
+                    <td className="px-4 py-3.5 text-sm font-semibold text-gray-800">{formatCurrency(c.totalAmount, c.currency)}</td>
                     <td className="px-4 py-3.5">
-                      <p className="text-sm text-brand-600">{formatCurrency(c.escrowAmount)}</p>
-                      <p className="text-xs text-green-500">{formatCurrency(c.releasedAmount)} released</p>
+                      <p className="text-sm text-brand-600">{formatCurrency(c.escrowAmount, c.currency)}</p>
+                      <p className="text-xs text-green-500">{formatCurrency(c.releasedAmount, c.currency)} released</p>
                     </td>
                     <td className="px-4 py-3.5 text-xs text-gray-500">{new Date(c.createdAt).toLocaleDateString()}</td>
                     <td className="px-5 py-3.5">

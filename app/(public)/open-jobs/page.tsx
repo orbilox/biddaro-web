@@ -142,7 +142,7 @@ function PublicJobCard({ job, onBid, hasBid, userRole, isMounted }: JobCardProps
             </div>
           </div>
           <div className="text-right flex-shrink-0 ml-2">
-            <p className="text-lg font-bold text-dark-900">{formatCurrency(job.budget)}</p>
+            <p className="text-lg font-bold text-dark-900">{formatCurrency(job.budget, job.currency)}</p>
             <p className="text-xs text-dark-400">Budget</p>
           </div>
         </div>
@@ -265,7 +265,7 @@ function BidModal({ job, open, onClose, onSuccess }: BidModalProps) {
       });
       toast.success(
         'Bid submitted!',
-        `Your bid of ${formatCurrency(parseFloat(amount))} has been sent to the client.`,
+        `Your bid of ${formatCurrency(parseFloat(amount), job.currency)} has been sent to the client.`,
       );
       onSuccess(job.id);
       onClose();
@@ -319,7 +319,7 @@ function BidModal({ job, open, onClose, onSuccess }: BidModalProps) {
               </Badge>
             </div>
             <div className="text-right flex-shrink-0">
-              <p className="text-xl font-bold text-brand-600">{formatCurrency(job.budget)}</p>
+              <p className="text-xl font-bold text-brand-600">{formatCurrency(job.budget, job.currency)}</p>
               <p className="text-xs text-dark-400">Budget</p>
             </div>
           </div>

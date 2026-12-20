@@ -100,7 +100,7 @@ function BidInsightsModal({ job, open, onClose }: InsightsModalProps) {
             </p>
           </div>
           <div className="text-right flex-shrink-0">
-            <p className="text-lg font-bold text-brand-600">{formatCurrency(job.budget)}</p>
+            <p className="text-lg font-bold text-brand-600">{formatCurrency(job.budget, job.currency)}</p>
             <p className="text-xs text-dark-400">Budget</p>
           </div>
         </div>
@@ -197,7 +197,7 @@ function BidInsightsModal({ job, open, onClose }: InsightsModalProps) {
                     style={{ width: `${Math.min(100, Math.abs(data.budgetVsAvg) * 2 + 50)}%` }}
                   />
                 </div>
-                <span className="flex-shrink-0 w-20">{formatCurrency(job.budget)}</span>
+                <span className="flex-shrink-0 w-20">{formatCurrency(job.budget, job.currency)}</span>
               </div>
               <div className="flex justify-between mt-1 text-[10px] text-dark-300">
                 <span>Avg Bid</span>
@@ -256,7 +256,7 @@ function MyJobCard({ job, onInsights }: MyJobCardProps) {
             </div>
           </div>
           <div className="text-right flex-shrink-0 ml-1">
-            <p className="text-base font-bold text-dark-900">{formatCurrency(job.budget)}</p>
+            <p className="text-base font-bold text-dark-900">{formatCurrency(job.budget, job.currency)}</p>
             <p className="text-xs text-dark-400">Budget</p>
           </div>
         </div>

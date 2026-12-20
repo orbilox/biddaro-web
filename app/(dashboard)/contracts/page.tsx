@@ -177,7 +177,7 @@ function ContractCard({
       <div className="flex items-center gap-4 py-3 bg-gray-50 rounded-xl px-4 mb-3 flex-wrap">
         <div>
           <p className="text-xs text-dark-400">Contract Value</p>
-          <p className="text-lg font-bold text-dark-900">{formatCurrency(contract.totalAmount)}</p>
+          <p className="text-lg font-bold text-dark-900">{formatCurrency(contract.totalAmount, contract.currency)}</p>
         </div>
         {contract.startDate && (
           <>

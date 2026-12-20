@@ -34,7 +34,7 @@ export function JobCard({ job, compact }: JobCardProps) {
             <span className="text-xs text-dark-400 flex items-center gap-1">
               <MapPin className="w-3 h-3" /> {job.location}
             </span>
-            <span className="text-xs font-medium text-brand-600">{formatCurrency(job.budget)}</span>
+            <span className="text-xs font-medium text-brand-600">{formatCurrency(job.budget, job.currency)}</span>
           </div>
         </div>
         <ChevronRight className="w-4 h-4 text-dark-300 group-hover:text-brand-500 transition-colors flex-shrink-0" />
@@ -65,7 +65,7 @@ export function JobCard({ job, compact }: JobCardProps) {
             </div>
           </div>
           <div className="text-right flex-shrink-0">
-            <p className="text-xl font-bold text-dark-900">{formatCurrency(job.budget)}</p>
+            <p className="text-xl font-bold text-dark-900">{formatCurrency(job.budget, job.currency)}</p>
             <p className="text-xs text-dark-400">Budget</p>
           </div>
         </div>

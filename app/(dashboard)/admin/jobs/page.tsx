@@ -23,6 +23,7 @@ interface AdminJob {
   category: string;
   budget?: number;
   budgetType: string;
+  currency?: string;
   location?: string;
   status: string;
   createdAt: string;
@@ -32,8 +33,8 @@ interface AdminJob {
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
-function formatCurrency(n: number) {
-  return new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', minimumFractionDigits: 0 }).format(n);
+function formatCurrency(n: number, currency = 'USD') {
+  return new Intl.NumberFormat('en-US', { style: 'currency', currency, minimumFractionDigits: 0 }).format(n);
 }
 
 const STATUS_COLORS: Record<string, string> = {
@@ -86,7 +87,7 @@ function JobDetailModal({ jobId, onClose, onCancelled }: { jobId: string; onClos
                 <span className={`text-xs font-medium px-2.5 py-1 rounded-full ${STATUS_COLORS[job.status] || 'bg-gray-100 text-gray-600'}`}>{job.status}</span>
                 <span className="text-xs text-gray-500 bg-gray-100 px-2.5 py-1 rounded-full">{job.category}</span>
                 {job.budgetType !== 'negotiable' && job.budget && (
-                  <span className="text-xs text-brand-600 font-medium">{formatCurrency(job.budget)}</span>
+                  <span className="text-xs text-brand-600 font-medium">{formatCurrency(job.budget, job.currency)}</span>
                 )}
               </div>
             </div>
@@ -131,7 +132,7 @@ function JobDetailModal({ jobId, onClose, onCancelled }: { jobId: string; onClos
                       <span className="text-sm text-gray-700">{bid.contractor.firstName} {bid.contractor.lastName}</span>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-sm font-semibold text-gray-800">{formatCurrency(bid.amount)}</span>
+                      <span className="text-sm font-semibold text-gray-800">{formatCurrency(bid.amount, job.currency)}</span>
                       <span className={`text-xs px-2 py-0.5 rounded-full ${STATUS_COLORS[bid.status] || 'bg-gray-100 text-gray-500'}`}>{bid.status}</span>
                     </div>
                   </div>
@@ -261,7 +262,7 @@ export default function AdminJobsPage() {
                     </span>
                   </td>
                   <td className="px-4 py-3.5 text-sm text-gray-700">
-                    {job.budget ? formatCurrency(job.budget) : job.budgetType}
+                    {job.budget ? formatCurrency(job.budget, job.currency) : job.budgetType}
                   </td>
                   <td className="px-4 py-3.5 text-xs text-gray-500">
                     <span className="block">{job._count.bids} bids</span>

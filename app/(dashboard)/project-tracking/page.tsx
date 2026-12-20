@@ -231,7 +231,7 @@ function ContractFeedPanel({
             <span>·</span>
             <span>{contract.job.location}</span>
             <span>·</span>
-            <span>{formatCurrency(contract.totalAmount)}</span>
+            <span>{formatCurrency(contract.totalAmount, contract.currency)}</span>
           </div>
           <ProgressBar percent={progress} />
         </div>
