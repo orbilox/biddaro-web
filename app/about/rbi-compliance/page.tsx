@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   title: 'RBI Compliance & Regulatory Framework | Biddaro',
   description: 'Biddaro operates with RBI-compliant lending partners in India. Learn about our regulatory framework, lender verification process, borrower protections, and RBI Fair Practice Code adherence.',
   keywords: ['RBI compliant lender india', 'biddaro RBI', 'RBI fair practice code', 'NBFC compliant loan india'],
-  alternates: { canonical: 'https://biddaro.com/about/rbi-compliance' },
+  alternates: { canonical: 'https://www.biddaro.com/about/rbi-compliance' },
   openGraph: {
     title: 'RBI Compliance & Regulatory Framework | Biddaro',
     description: 'Biddaro works exclusively with RBI-registered and NBFC-compliant lenders. Our borrower protection framework explained.',
-    url: 'https://biddaro.com/about/rbi-compliance',
+    url: 'https://www.biddaro.com/about/rbi-compliance',
     type: 'website',
   },
 };
@@ -21,9 +21,9 @@ const breadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home',        item: 'https://biddaro.com' },
-    { '@type': 'ListItem', position: 2, name: 'About',       item: 'https://biddaro.com/about' },
-    { '@type': 'ListItem', position: 3, name: 'RBI Compliance', item: 'https://biddaro.com/about/rbi-compliance' },
+    { '@type': 'ListItem', position: 1, name: 'Home',        item: 'https://www.biddaro.com' },
+    { '@type': 'ListItem', position: 2, name: 'About',       item: 'https://www.biddaro.com/about' },
+    { '@type': 'ListItem', position: 3, name: 'RBI Compliance', item: 'https://www.biddaro.com/about/rbi-compliance' },
   ],
 };
 
@@ -31,7 +31,7 @@ const orgSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'Biddaro',
-  url: 'https://biddaro.com',
+  url: 'https://www.biddaro.com',
   description: 'Biddaro is India\'s construction loan marketplace connecting borrowers with RBI-registered and NBFC-compliant lenders.',
   knowsAbout: [
     'RBI Fair Practice Code',

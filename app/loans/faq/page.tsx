@@ -8,11 +8,11 @@ import { Footer } from '@/components/layout/Footer';
 export const metadata: Metadata = {
   title: 'Loan FAQ India 2025 — All Your Loan Questions Answered | Biddaro',
   description: 'Expert answers to 180+ loan questions in India 2025. Home loan eligibility, CIBIL score, EMI calculator, documents, government schemes, and more.',
-  alternates: { canonical: 'https://biddaro.com/loans/faq' },
+  alternates: { canonical: 'https://www.biddaro.com/loans/faq' },
   openGraph: {
     title: 'Loan FAQ India 2025 — All Your Loan Questions Answered | Biddaro',
     description: 'Expert answers to 180+ loan questions in India 2025. Home loan eligibility, CIBIL score, EMI calculator, documents, government schemes, and more.',
-    url: 'https://biddaro.com/loans/faq',
+    url: 'https://www.biddaro.com/loans/faq',
     type: 'website',
   },
 };
@@ -21,9 +21,9 @@ const breadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-    { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-    { '@type': 'ListItem', position: 3, name: 'FAQ', item: 'https://biddaro.com/loans/faq' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+    { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+    { '@type': 'ListItem', position: 3, name: 'FAQ', item: 'https://www.biddaro.com/loans/faq' },
   ],
 };
 

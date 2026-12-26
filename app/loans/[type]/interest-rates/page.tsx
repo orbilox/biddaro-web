@@ -24,8 +24,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `lowest ${loan.name.toLowerCase()} interest rate`,
       `${loan.name.toLowerCase()} rate of interest india`,
     ],
-    alternates: { canonical: `https://biddaro.com/loans/${loan.slug}/interest-rates` },
-    openGraph: { title, description, url: `https://biddaro.com/loans/${loan.slug}/interest-rates`, type: 'article' },
+    alternates: { canonical: `https://www.biddaro.com/loans/${loan.slug}/interest-rates` },
+    openGraph: { title, description, url: `https://www.biddaro.com/loans/${loan.slug}/interest-rates`, type: 'article' },
   };
 }
 
@@ -44,10 +44,10 @@ export default function LoanInterestRatesPage({ params }: Props) {
   const breadcrumbSchema = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: loan.name, item: `https://biddaro.com/loans/${loan.slug}` },
-      { '@type': 'ListItem', position: 4, name: 'Interest Rates', item: `https://biddaro.com/loans/${loan.slug}/interest-rates` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: loan.name, item: `https://www.biddaro.com/loans/${loan.slug}` },
+      { '@type': 'ListItem', position: 4, name: 'Interest Rates', item: `https://www.biddaro.com/loans/${loan.slug}/interest-rates` },
     ],
   };
   const faqSchema = {
@@ -58,8 +58,8 @@ export default function LoanInterestRatesPage({ params }: Props) {
     '@context': 'https://schema.org', '@type': 'Article',
     headline: `${loan.name} Interest Rates (${yr})`,
     author: { '@type': 'Organization', name: 'Biddaro' },
-    publisher: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
-    mainEntityOfPage: `https://biddaro.com/loans/${loan.slug}/interest-rates`,
+    publisher: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
+    mainEntityOfPage: `https://www.biddaro.com/loans/${loan.slug}/interest-rates`,
   };
 
   return (

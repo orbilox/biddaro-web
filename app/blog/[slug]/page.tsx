@@ -36,7 +36,7 @@ export async function generateMetadata({
     openGraph: {
       title: post.metaTitle,
       description: post.metaDescription,
-      url: `https://biddaro.com/blog/${post.slug}`,
+      url: `https://www.biddaro.com/blog/${post.slug}`,
       type: 'article',
       publishedTime: post.publishedAt,
       modifiedTime: post.updatedAt,
@@ -48,7 +48,7 @@ export async function generateMetadata({
       description: post.metaDescription,
     },
     alternates: {
-      canonical: `https://biddaro.com/blog/${post.slug}`,
+      canonical: `https://www.biddaro.com/blog/${post.slug}`,
     },
   };
 }
@@ -68,11 +68,11 @@ function buildJsonLd(post: NonNullable<ReturnType<typeof getBlogPost>>) {
     publisher: {
       '@type': 'Organization',
       name: 'Biddaro',
-      url: 'https://biddaro.com',
+      url: 'https://www.biddaro.com',
     },
     datePublished: post.publishedAt,
     dateModified: post.updatedAt ?? post.publishedAt,
-    url: `https://biddaro.com/blog/${post.slug}`,
+    url: `https://www.biddaro.com/blog/${post.slug}`,
     keywords: post.tags.join(', '),
   };
 }

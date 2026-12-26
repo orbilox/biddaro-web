@@ -32,7 +32,7 @@ const itemListSchema = {
     '@type': 'ListItem',
     position: i + 1,
     name: t.title,
-    url: `https://biddaro.com/biddaro-inspect/templates/${t.slug}`,
+    url: `https://www.biddaro.com/biddaro-inspect/templates/${t.slug}`,
   })),
 };
 

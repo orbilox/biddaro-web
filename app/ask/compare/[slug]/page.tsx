@@ -27,12 +27,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: {
       title: p.metaTitle,
       description: p.metaDescription,
-      url: `https://biddaro.com/ask/compare/${p.slug}`,
+      url: `https://www.biddaro.com/ask/compare/${p.slug}`,
       type: 'article',
       publishedTime: p.publishedAt,
       modifiedTime: p.updatedAt,
     },
-    alternates: { canonical: `https://biddaro.com/ask/compare/${p.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/ask/compare/${p.slug}` },
   };
 }
 
@@ -109,8 +109,8 @@ export default function ComparePage({ params }: Props) {
     datePublished: p.publishedAt,
     dateModified: p.updatedAt,
     author: { '@type': 'Organization', name: 'Biddaro' },
-    publisher: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
-    mainEntityOfPage: { '@type': 'WebPage', '@id': `https://biddaro.com/ask/compare/${p.slug}` },
+    publisher: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': `https://www.biddaro.com/ask/compare/${p.slug}` },
   };
 
   const faqJsonLd = {

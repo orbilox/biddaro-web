@@ -54,8 +54,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `${loan.name.toLowerCase()} eligibility documents`,
       `papers needed for ${loan.name.toLowerCase()} india`,
     ],
-    alternates: { canonical: `https://biddaro.com/loans/${loan.slug}/documents` },
-    openGraph: { title, description, url: `https://biddaro.com/loans/${loan.slug}/documents`, type: 'article' },
+    alternates: { canonical: `https://www.biddaro.com/loans/${loan.slug}/documents` },
+    openGraph: { title, description, url: `https://www.biddaro.com/loans/${loan.slug}/documents`, type: 'article' },
   };
 }
 
@@ -74,10 +74,10 @@ export default function LoanDocumentsPage({ params }: Props) {
   const breadcrumbSchema = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: loan.name, item: `https://biddaro.com/loans/${loan.slug}` },
-      { '@type': 'ListItem', position: 4, name: 'Documents Required', item: `https://biddaro.com/loans/${loan.slug}/documents` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: loan.name, item: `https://www.biddaro.com/loans/${loan.slug}` },
+      { '@type': 'ListItem', position: 4, name: 'Documents Required', item: `https://www.biddaro.com/loans/${loan.slug}/documents` },
     ],
   };
   const faqSchema = {
@@ -88,8 +88,8 @@ export default function LoanDocumentsPage({ params }: Props) {
     '@context': 'https://schema.org', '@type': 'Article',
     headline: `Documents Required for ${loan.name} (${yr})`,
     author: { '@type': 'Organization', name: 'Biddaro' },
-    publisher: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
-    mainEntityOfPage: `https://biddaro.com/loans/${loan.slug}/documents`,
+    publisher: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
+    mainEntityOfPage: `https://www.biddaro.com/loans/${loan.slug}/documents`,
   };
 
   return (

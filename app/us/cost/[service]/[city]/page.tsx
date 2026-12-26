@@ -50,11 +50,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `best ${svc.name.toLowerCase()} contractors ${city}`,
       `${svc.name.toLowerCase()} cost ${state}`,
     ],
-    alternates: { canonical: `https://biddaro.com/us/cost/${svc.slug}/${cityData.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/us/cost/${svc.slug}/${cityData.slug}` },
     openGraph: {
       title,
       description: desc,
-      url: `https://biddaro.com/us/cost/${svc.slug}/${cityData.slug}`,
+      url: `https://www.biddaro.com/us/cost/${svc.slug}/${cityData.slug}`,
       type: 'website',
     },
   };
@@ -79,10 +79,10 @@ export default function USCostCityPage({ params }: Props) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'US Cost Guides', item: 'https://biddaro.com/us/cost' },
-        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://biddaro.com/us/cost/${svc.slug}` },
-        { '@type': 'ListItem', position: 4, name: city, item: `https://biddaro.com/us/cost/${svc.slug}/${cityData.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'US Cost Guides', item: 'https://www.biddaro.com/us/cost' },
+        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://www.biddaro.com/us/cost/${svc.slug}` },
+        { '@type': 'ListItem', position: 4, name: city, item: `https://www.biddaro.com/us/cost/${svc.slug}/${cityData.slug}` },
       ],
     },
     {
@@ -90,10 +90,10 @@ export default function USCostCityPage({ params }: Props) {
       '@type': 'Service',
       name: `${svc.name} in ${city}, ${state.name}`,
       description: r(svc.metaDesc),
-      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
       areaServed: { '@type': 'City', name: city, containedInPlace: { '@type': 'State', name: state.name, containedInPlace: { '@type': 'Country', name: 'United States' } } },
       priceRange: `$${svc.avgLow} – $${svc.avgHigh} ${svc.avgUnit}`,
-      url: `https://biddaro.com/us/cost/${svc.slug}/${cityData.slug}`,
+      url: `https://www.biddaro.com/us/cost/${svc.slug}/${cityData.slug}`,
     },
     {
       '@context': 'https://schema.org',

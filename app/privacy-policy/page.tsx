@@ -5,7 +5,7 @@ import { Shield, ChevronRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Privacy Policy | Biddaro',
   description: 'Learn how Biddaro collects, uses, and protects your personal information. Our privacy policy covers data collection, usage, and your rights.',
-  alternates: { canonical: 'https://biddaro.com/privacy-policy' },
+  alternates: { canonical: 'https://www.biddaro.com/privacy-policy' },
   robots: { index: true, follow: true },
 };
 

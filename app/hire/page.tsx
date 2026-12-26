@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     'plumbers near me India', 'electricians India', 'renovation contractors',
     'Biddaro marketplace India',
   ],
-  alternates: { canonical: 'https://biddaro.com/hire' },
+  alternates: { canonical: 'https://www.biddaro.com/hire' },
   openGraph: {
     title: 'Find Top Construction Contractors in India | Biddaro',
     description: 'Connect with 500+ verified contractors across all Indian states. Post a job free today.',
-    url: 'https://biddaro.com/hire',
+    url: 'https://www.biddaro.com/hire',
     type: 'website',
   },
 };
@@ -30,14 +30,14 @@ function JsonLd() {
       '@type': 'WebPage',
       name: 'Find Construction Contractors in India',
       description: 'Browse contractors by category and location across India.',
-      url: 'https://biddaro.com/hire',
+      url: 'https://www.biddaro.com/hire',
     },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'Find Contractors', item: 'https://biddaro.com/hire' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'Find Contractors', item: 'https://www.biddaro.com/hire' },
       ],
     },
   ];

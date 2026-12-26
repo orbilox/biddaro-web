@@ -10,8 +10,8 @@ export const metadata: Metadata = {
   title: `Loan Eligibility Calculator ${yr} — How Much Loan Can I Get? | Biddaro`,
   description: `Free loan eligibility calculator. Find out how much loan you can get in India based on your monthly income, existing EMIs, interest rate and tenure. Instant estimate, no sign-up.`,
   keywords: ['loan eligibility calculator', 'how much loan can i get', 'loan eligibility india', 'home loan eligibility calculator', 'personal loan eligibility'],
-  alternates: { canonical: 'https://biddaro.com/loans/eligibility-calculator' },
-  openGraph: { title: `Loan Eligibility Calculator ${yr} | Biddaro`, description: 'Find out how much loan you qualify for based on your income.', url: 'https://biddaro.com/loans/eligibility-calculator', type: 'website' },
+  alternates: { canonical: 'https://www.biddaro.com/loans/eligibility-calculator' },
+  openGraph: { title: `Loan Eligibility Calculator ${yr} | Biddaro`, description: 'Find out how much loan you qualify for based on your income.', url: 'https://www.biddaro.com/loans/eligibility-calculator', type: 'website' },
 };
 
 const faqs = [
@@ -24,17 +24,17 @@ export default function EligibilityCalculatorPage() {
   const webAppSchema = {
     '@context': 'https://schema.org', '@type': 'WebApplication',
     name: 'Biddaro Loan Eligibility Calculator', applicationCategory: 'FinanceApplication', operatingSystem: 'Web',
-    url: 'https://biddaro.com/loans/eligibility-calculator',
+    url: 'https://www.biddaro.com/loans/eligibility-calculator',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
-    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
   };
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const breadcrumbSchema = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: 'Eligibility Calculator', item: 'https://biddaro.com/loans/eligibility-calculator' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: 'Eligibility Calculator', item: 'https://www.biddaro.com/loans/eligibility-calculator' },
     ],
   };
 

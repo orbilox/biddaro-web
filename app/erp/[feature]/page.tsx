@@ -24,11 +24,11 @@ export async function generateMetadata(
     title: feat.metaTitle,
     description: feat.metaDescription,
     keywords: feat.keywords,
-    alternates: { canonical: `https://biddaro.com/erp/${slug}` },
+    alternates: { canonical: `https://www.biddaro.com/erp/${slug}` },
     openGraph: {
       title: feat.metaTitle,
       description: feat.metaDescription,
-      url: `https://biddaro.com/erp/${slug}`,
+      url: `https://www.biddaro.com/erp/${slug}`,
       type: 'website',
     },
     twitter: { card: 'summary_large_image', site: '@biddaro' },
@@ -48,9 +48,9 @@ export default async function ErpFeaturePage(
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://biddaro.com/erp' },
-      { '@type': 'ListItem', position: 3, name: feat.name, item: `https://biddaro.com/erp/${slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://www.biddaro.com/erp' },
+      { '@type': 'ListItem', position: 3, name: feat.name, item: `https://www.biddaro.com/erp/${slug}` },
     ],
   };
 
@@ -61,7 +61,7 @@ export default async function ErpFeaturePage(
     description: feat.description,
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web, iOS, Android',
-    url: `https://biddaro.com/erp/${slug}`,
+    url: `https://www.biddaro.com/erp/${slug}`,
     offers: {
       '@type': 'Offer',
       price: feat.price.replace('$', ''),
@@ -73,7 +73,7 @@ export default async function ErpFeaturePage(
       ratingValue: '4.8',
       reviewCount: '342',
     },
-    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
   };
 
   const faqJsonLd = {

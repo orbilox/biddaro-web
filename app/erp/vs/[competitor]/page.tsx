@@ -18,8 +18,8 @@ export async function generateMetadata(
   return {
     title: cmp.metaTitle,
     description: cmp.metaDescription,
-    alternates: { canonical: `https://biddaro.com/erp/vs/${slug}` },
-    openGraph: { title: cmp.metaTitle, description: cmp.metaDescription, url: `https://biddaro.com/erp/vs/${slug}` },
+    alternates: { canonical: `https://www.biddaro.com/erp/vs/${slug}` },
+    openGraph: { title: cmp.metaTitle, description: cmp.metaDescription, url: `https://www.biddaro.com/erp/vs/${slug}` },
     twitter: { card: 'summary_large_image', site: '@biddaro' },
   };
 }
@@ -41,10 +41,10 @@ export default async function ErpComparisonPage(
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://biddaro.com/erp' },
-      { '@type': 'ListItem', position: 3, name: 'Comparisons', item: 'https://biddaro.com/erp/vs' },
-      { '@type': 'ListItem', position: 4, name: `Biddaro vs ${cmp.competitor}`, item: `https://biddaro.com/erp/vs/${slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://www.biddaro.com/erp' },
+      { '@type': 'ListItem', position: 3, name: 'Comparisons', item: 'https://www.biddaro.com/erp/vs' },
+      { '@type': 'ListItem', position: 4, name: `Biddaro vs ${cmp.competitor}`, item: `https://www.biddaro.com/erp/vs/${slug}` },
     ],
   };
 

@@ -17,11 +17,11 @@ export const metadata: Metadata = {
     'BOQ software India',
     'DPR software construction India',
   ],
-  alternates: { canonical: 'https://biddaro.com/erp/india' },
+  alternates: { canonical: 'https://www.biddaro.com/erp/india' },
   openGraph: {
     title: 'Construction ERP Software in India | Biddaro',
     description: 'Indian construction ERP with INR pricing, Razorpay payments, and workflows designed for Indian contractors. Manage sites, BOQ, DPR, labor, and materials.',
-    url: 'https://biddaro.com/erp/india',
+    url: 'https://www.biddaro.com/erp/india',
   },
 };
 
@@ -40,9 +40,9 @@ export default function ErpIndiaPage() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://biddaro.com/erp' },
-      { '@type': 'ListItem', position: 3, name: 'India', item: 'https://biddaro.com/erp/india' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://www.biddaro.com/erp' },
+      { '@type': 'ListItem', position: 3, name: 'India', item: 'https://www.biddaro.com/erp/india' },
     ],
   };
 

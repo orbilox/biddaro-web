@@ -29,11 +29,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       'HDB renovation contractors',
       'Biddaro contractors Singapore',
     ],
-    alternates: { canonical: `https://biddaro.com/sg/hire/${cat.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/sg/hire/${cat.slug}` },
     openGraph: {
       title: `${cat.plural} in Singapore | Biddaro`,
       description: `Find BCA-registered ${cat.plural.toLowerCase()} across Singapore. Post free, get bids fast.`,
-      url: `https://biddaro.com/sg/hire/${cat.slug}`,
+      url: `https://www.biddaro.com/sg/hire/${cat.slug}`,
       type: 'website',
     },
   };
@@ -47,9 +47,9 @@ function JsonLd({ cat }: { cat: ReturnType<typeof getSGCategory> }) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'Singapore', item: 'https://biddaro.com/sg' },
-        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://biddaro.com/sg/hire/${cat.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'Singapore', item: 'https://www.biddaro.com/sg' },
+        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://www.biddaro.com/sg/hire/${cat.slug}` },
       ],
     },
     {
@@ -57,7 +57,7 @@ function JsonLd({ cat }: { cat: ReturnType<typeof getSGCategory> }) {
       '@type': 'Service',
       name: cat.name,
       description: cat.longDesc.replace('{state}', 'Singapore'),
-      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
       areaServed: { '@type': 'Country', name: 'Singapore' },
     },
   ];

@@ -43,10 +43,10 @@ const organizationSchema = {
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'Biddaro',
-  url: 'https://biddaro.com',
+  url: 'https://www.biddaro.com',
   logo: {
     '@type': 'ImageObject',
-    url: 'https://biddaro.com/icons/icon-192.png',
+    url: 'https://www.biddaro.com/icons/icon-192.png',
     width: 192,
     height: 192,
   },
@@ -65,7 +65,7 @@ const organizationSchema = {
       contactType: 'customer service',
       areaServed: 'IN',
       availableLanguage: ['English', 'Hindi'],
-      url: 'https://biddaro.com/contact',
+      url: 'https://www.biddaro.com/contact',
     },
   ],
   sameAs: [

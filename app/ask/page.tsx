@@ -14,12 +14,12 @@ export const metadata: Metadata = {
   title: 'AI Answers for Construction & Home Renovation India | Biddaro',
   description:
     'Browse 70+ AI-powered expert answers on house construction costs, materials, Vastu, contractor hiring, legal permits — plus city-specific pricing for 30 Indian cities and 20 material comparisons.',
-  alternates: { canonical: 'https://biddaro.com/ask' },
+  alternates: { canonical: 'https://www.biddaro.com/ask' },
   openGraph: {
     title: 'AI Answers for Construction & Home Renovation India | Biddaro',
     description:
       'Expert AI answers on construction costs, materials, Vastu, contractor hiring — city-specific pricing for 30 Indian cities, 20 material comparisons.',
-    url: 'https://biddaro.com/ask',
+    url: 'https://www.biddaro.com/ask',
     type: 'website',
   },
 };

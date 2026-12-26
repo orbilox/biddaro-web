@@ -23,12 +23,12 @@ export const metadata: Metadata = {
     'build planner software',
     'construction site tracking software',
   ],
-  alternates: { canonical: 'https://biddaro.com/erp' },
+  alternates: { canonical: 'https://www.biddaro.com/erp' },
   openGraph: {
     title: 'Construction ERP Software for Contractors & Builders | Biddaro',
     description:
       'Run your entire construction business from one platform — site management, project tracking, build planning, and more. Start free today.',
-    url: 'https://biddaro.com/erp',
+    url: 'https://www.biddaro.com/erp',
     type: 'website',
   },
   twitter: { card: 'summary_large_image', site: '@biddaro' },
@@ -44,7 +44,7 @@ const softwareJsonLd = {
     'Construction ERP software for contractors and builders — site management, project tracking, build planning, and team collaboration in one platform.',
   applicationCategory: 'BusinessApplication',
   operatingSystem: 'Web, iOS, Android',
-  url: 'https://biddaro.com/erp',
+  url: 'https://www.biddaro.com/erp',
   offers: {
     '@type': 'AggregateOffer',
     lowPrice: '7.99',
@@ -62,7 +62,7 @@ const softwareJsonLd = {
   provider: {
     '@type': 'Organization',
     name: 'Biddaro',
-    url: 'https://biddaro.com',
+    url: 'https://www.biddaro.com',
   },
 };
 
@@ -70,8 +70,8 @@ const breadcrumbJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-    { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://biddaro.com/erp' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+    { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://www.biddaro.com/erp' },
   ],
 };
 

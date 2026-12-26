@@ -18,8 +18,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `${cat.plural} in UAE \u2013 Find & Hire Top ${cat.name} Contractors | Biddaro`,
     description: `Connect with verified ${cat.plural.toLowerCase()} across all UAE emirates. Post your ${cat.name.toLowerCase()} job free on Biddaro and receive competitive bids within hours.`,
     keywords: [`${cat.plural.toLowerCase()} UAE`, `hire ${cat.plural.toLowerCase()} Dubai`, `${cat.name.toLowerCase()} contractors Abu Dhabi`],
-    alternates: { canonical: `https://biddaro.com/uae/hire/${cat.slug}` },
-    openGraph: { title: `${cat.plural} in UAE | Biddaro`, description: `Find verified ${cat.plural.toLowerCase()} across UAE.`, url: `https://biddaro.com/uae/hire/${cat.slug}`, type: 'website' },
+    alternates: { canonical: `https://www.biddaro.com/uae/hire/${cat.slug}` },
+    openGraph: { title: `${cat.plural} in UAE | Biddaro`, description: `Find verified ${cat.plural.toLowerCase()} across UAE.`, url: `https://www.biddaro.com/uae/hire/${cat.slug}`, type: 'website' },
   };
 }
 
@@ -27,13 +27,13 @@ function JsonLd({ cat }: { cat: NonNullable<ReturnType<typeof getUAECategory>> }
   const schema = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'UAE', item: 'https://biddaro.com/uae/hire' },
-        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://biddaro.com/uae/hire/${cat.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'UAE', item: 'https://www.biddaro.com/uae/hire' },
+        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://www.biddaro.com/uae/hire/${cat.slug}` },
       ],
     },
     { '@context': 'https://schema.org', '@type': 'Service', name: cat.name, description: cat.longDesc.replace('{state}', 'UAE'),
-      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
       areaServed: { '@type': 'Country', name: 'United Arab Emirates' },
     },
   ];

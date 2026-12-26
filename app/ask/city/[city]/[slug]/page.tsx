@@ -29,11 +29,11 @@ export async function generateMetadata({
     title,
     description,
     keywords: [...q.keywords, city.name, city.state, `construction ${city.name}`, `renovation ${city.name}`],
-    alternates: { canonical: `https://biddaro.com/ask/city/${citySlug}/${slug}` },
+    alternates: { canonical: `https://www.biddaro.com/ask/city/${citySlug}/${slug}` },
     openGraph: {
       title,
       description,
-      url: `https://biddaro.com/ask/city/${citySlug}/${slug}`,
+      url: `https://www.biddaro.com/ask/city/${citySlug}/${slug}`,
       type: 'article',
       publishedTime: q.publishedAt,
       modifiedTime: q.updatedAt,
@@ -52,7 +52,7 @@ function CityQuestionJsonLd({
   citySlug: string;
 }) {
   if (!city) return null;
-  const base = 'https://biddaro.com';
+  const base = 'https://www.biddaro.com';
   const url = `${base}/ask/city/${citySlug}/${slug}`;
   const cityAnswer = `${question.summary} In ${city.name}, construction costs typically range from ₹${city.constructionCost.basic.toLocaleString('en-IN')} to ₹${city.constructionCost.standard.toLocaleString('en-IN')} per sqft for standard residential construction (2024).`;
 

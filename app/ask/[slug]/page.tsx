@@ -29,11 +29,11 @@ export async function generateMetadata({
     title: q.metaTitle,
     description: q.metaDescription,
     keywords: q.keywords,
-    alternates: { canonical: `https://biddaro.com/ask/${slug}` },
+    alternates: { canonical: `https://www.biddaro.com/ask/${slug}` },
     openGraph: {
       title: q.metaTitle,
       description: q.metaDescription,
-      url: `https://biddaro.com/ask/${slug}`,
+      url: `https://www.biddaro.com/ask/${slug}`,
       type: 'article',
       publishedTime: q.publishedAt,
       modifiedTime: q.updatedAt,
@@ -51,7 +51,7 @@ export async function generateMetadata({
 
 /* ── JSON-LD ───────────────────────────────────────────────────── */
 function JsonLd({ q }: { q: AskQuestion }) {
-  const base = 'https://biddaro.com';
+  const base = 'https://www.biddaro.com';
   const url = `${base}/ask/${q.slug}`;
 
   const articleSchema = {

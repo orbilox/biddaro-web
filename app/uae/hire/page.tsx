@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     'plumbers near me Dubai', 'electricians Abu Dhabi', 'renovation contractors UAE',
     'Biddaro marketplace UAE',
   ],
-  alternates: { canonical: 'https://biddaro.com/uae/hire' },
+  alternates: { canonical: 'https://www.biddaro.com/uae/hire' },
   openGraph: {
     title: 'Find Top Construction Contractors in UAE | Biddaro',
     description: 'Connect with 500+ verified contractors across all UAE emirates. Post a job free today.',
-    url: 'https://biddaro.com/uae/hire',
+    url: 'https://www.biddaro.com/uae/hire',
     type: 'website',
   },
 };
@@ -29,15 +29,15 @@ function JsonLd() {
       '@type': 'WebPage',
       name: 'Find Construction Contractors in UAE',
       description: 'Browse contractors by category and location across the United Arab Emirates.',
-      url: 'https://biddaro.com/uae/hire',
+      url: 'https://www.biddaro.com/uae/hire',
     },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'UAE', item: 'https://biddaro.com/uae/hire' },
-        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://biddaro.com/uae/hire' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'UAE', item: 'https://www.biddaro.com/uae/hire' },
+        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://www.biddaro.com/uae/hire' },
       ],
     },
   ];

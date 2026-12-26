@@ -22,7 +22,7 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/admin/', '/api/'],
       },
     ],
-    sitemap: 'https://biddaro.com/sitemap.xml',
-    host: 'https://biddaro.com',
+    sitemap: 'https://www.biddaro.com/sitemap.xml',
+    host: 'https://www.biddaro.com',
   };
 }

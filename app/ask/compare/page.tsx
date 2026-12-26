@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Compare Construction Materials India | Biddaro',
     description: 'Side-by-side comparisons of construction materials with Indian pricing and expert verdicts.',
-    url: 'https://biddaro.com/ask/compare',
+    url: 'https://www.biddaro.com/ask/compare',
   },
 };
 

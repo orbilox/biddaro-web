@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { INSPECT_FAQS } from '@/lib/inspect-seo-data';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://biddaro.com'),
+  metadataBase: new URL('https://www.biddaro.com'),
   title: 'Building Inspection Report Software Singapore | Biddaro Inspect AI',
   description:
     'AI-powered building inspection and defect report software for Singapore contractors, QS firms and building consultants. Generate professional inspection reports for HDB, condo and commercial projects.',
@@ -18,11 +18,11 @@ export const metadata: Metadata = {
     'site inspection app Singapore',
     'BCA inspection report software',
   ],
-  alternates: { canonical: 'https://biddaro.com/biddaro-inspect/singapore' },
+  alternates: { canonical: 'https://www.biddaro.com/biddaro-inspect/singapore' },
   openGraph: {
     title: 'Building Inspection Software Singapore | Biddaro',
     description: 'AI inspection reports for Singapore contractors and QS firms — from site capture to client report in minutes.',
-    url: 'https://biddaro.com/biddaro-inspect/singapore',
+    url: 'https://www.biddaro.com/biddaro-inspect/singapore',
     siteName: 'Biddaro',
     type: 'website',
   },
@@ -44,9 +44,9 @@ const breadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-    { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://biddaro.com/biddaro-inspect' },
-    { '@type': 'ListItem', position: 3, name: 'Singapore', item: 'https://biddaro.com/biddaro-inspect/singapore' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+    { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://www.biddaro.com/biddaro-inspect' },
+    { '@type': 'ListItem', position: 3, name: 'Singapore', item: 'https://www.biddaro.com/biddaro-inspect/singapore' },
   ],
 };
 

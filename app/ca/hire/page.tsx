@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     'plumbers near me Canada', 'electricians Canada', 'renovation contractors',
     'Biddaro marketplace Canada',
   ],
-  alternates: { canonical: 'https://biddaro.com/ca/hire' },
+  alternates: { canonical: 'https://www.biddaro.com/ca/hire' },
   openGraph: {
     title: 'Find Top Construction Contractors in Canada | Biddaro',
     description: 'Connect with 500+ verified contractors across all US states. Post a job free today.',
-    url: 'https://biddaro.com/ca/hire',
+    url: 'https://www.biddaro.com/ca/hire',
     type: 'website',
   },
 };
@@ -29,15 +29,15 @@ function JsonLd() {
       '@type': 'WebPage',
       name: 'Find Construction Contractors in Canada',
       description: 'Browse contractors by category and location across the Canada.',
-      url: 'https://biddaro.com/ca/hire',
+      url: 'https://www.biddaro.com/ca/hire',
     },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'Canada', item: 'https://biddaro.com/ca' },
-        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://biddaro.com/ca/hire' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'Canada', item: 'https://www.biddaro.com/ca' },
+        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://www.biddaro.com/ca/hire' },
       ],
     },
   ];

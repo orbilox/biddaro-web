@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   title: 'Site Map — Biddaro | Complete Website Structure (India · UAE · Singapore · USA · Australia · Canada)',
   description:
     'Complete site map of Biddaro — the global construction job marketplace. Browse all hire pages, cost guides, Q&A articles, and more across India, UAE (English & Arabic), Singapore, USA, Australia, and Canada.',
-  alternates: { canonical: 'https://biddaro.com/html-sitemap' },
+  alternates: { canonical: 'https://www.biddaro.com/html-sitemap' },
   robots: { index: true, follow: true },
 };
 

@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     'plumbers near me USA', 'electricians USA', 'renovation contractors',
     'Biddaro marketplace USA',
   ],
-  alternates: { canonical: 'https://biddaro.com/us/hire' },
+  alternates: { canonical: 'https://www.biddaro.com/us/hire' },
   openGraph: {
     title: 'Find Top Construction Contractors in USA | Biddaro',
     description: 'Connect with 500+ verified contractors across all US states. Post a job free today.',
-    url: 'https://biddaro.com/us/hire',
+    url: 'https://www.biddaro.com/us/hire',
     type: 'website',
   },
 };
@@ -29,15 +29,15 @@ function JsonLd() {
       '@type': 'WebPage',
       name: 'Find Construction Contractors in USA',
       description: 'Browse contractors by category and location across the United States.',
-      url: 'https://biddaro.com/us/hire',
+      url: 'https://www.biddaro.com/us/hire',
     },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'USA', item: 'https://biddaro.com/us' },
-        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://biddaro.com/us/hire' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'USA', item: 'https://www.biddaro.com/us' },
+        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://www.biddaro.com/us/hire' },
       ],
     },
   ];

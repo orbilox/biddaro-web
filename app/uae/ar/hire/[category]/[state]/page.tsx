@@ -22,14 +22,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!cat || !loc) return {};
   const title = `أفضل ${cat.plural} في ${loc.name} – توظيف ${cat.name} معتمد | بيداروا`;
   const description = `ابحث عن ${cat.plural} في ${loc.name}. أنشئ مشروعك مجاناً واحصل على عروض من ${cat.name} موثقين في ${loc.name} خلال ساعات.`;
-  const url = `https://biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}`;
+  const url = `https://www.biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}`;
   return {
     title, description,
     keywords: [`${cat.plural} ${loc.name}`, `${cat.name} في ${loc.name}`, `مقاول ${loc.name}`, `توظيف ${cat.name} ${loc.name}`],
     alternates: {
       canonical: url,
       languages: {
-        'en-AE': `https://biddaro.com/uae/hire/${cat.slug}/${loc.slug}`,
+        'en-AE': `https://www.biddaro.com/uae/hire/${cat.slug}/${loc.slug}`,
         'ar-AE': url,
       },
     },
@@ -43,15 +43,15 @@ function JsonLd({
   cat: NonNullable<ReturnType<typeof getUAECategoryAR>>;
   loc: NonNullable<ReturnType<typeof getUAELocationAR>>;
 }) {
-  const url = `https://biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}`;
+  const url = `https://www.biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}`;
   const schema = [
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'مقاولو الإمارات', item: 'https://biddaro.com/uae/ar/hire' },
-        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://biddaro.com/uae/ar/hire/${cat.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'مقاولو الإمارات', item: 'https://www.biddaro.com/uae/ar/hire' },
+        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://www.biddaro.com/uae/ar/hire/${cat.slug}` },
         { '@type': 'ListItem', position: 4, name: loc.name, item: url },
       ],
     },
@@ -60,7 +60,7 @@ function JsonLd({
       '@type': 'Service',
       name: `خدمات ${cat.name} في ${loc.name}`,
       description: cat.longDesc.replace(/\{state\}/g, loc.name),
-      provider: { '@type': 'Organization', name: 'بيداروا', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'بيداروا', url: 'https://www.biddaro.com' },
       areaServed: { '@type': 'AdministrativeArea', name: loc.name, containedInPlace: { '@type': 'Country', name: 'United Arab Emirates' } },
       inLanguage: 'ar',
     },

@@ -30,7 +30,7 @@ export async function generateMetadata({
     openGraph: {
       title: useCase.metaTitle,
       description: useCase.metaDescription,
-      url: `https://biddaro.com/ai/${useCase.slug}`,
+      url: `https://www.biddaro.com/ai/${useCase.slug}`,
       type: 'website',
     },
     twitter: {
@@ -39,7 +39,7 @@ export async function generateMetadata({
       description: useCase.metaDescription,
     },
     alternates: {
-      canonical: `https://biddaro.com/ai/${useCase.slug}`,
+      canonical: `https://www.biddaro.com/ai/${useCase.slug}`,
     },
   };
 }
@@ -54,7 +54,7 @@ function buildJsonLd(useCase: ReturnType<typeof getUseCase>) {
     '@type': 'SoftwareApplication',
     name: useCase.title,
     description: useCase.metaDescription,
-    url: `https://biddaro.com/ai/${useCase.slug}`,
+    url: `https://www.biddaro.com/ai/${useCase.slug}`,
     applicationCategory: 'UtilitiesApplication',
     operatingSystem: 'Web',
     offers: {
@@ -65,7 +65,7 @@ function buildJsonLd(useCase: ReturnType<typeof getUseCase>) {
     provider: {
       '@type': 'Organization',
       name: 'Biddaro',
-      url: 'https://biddaro.com',
+      url: 'https://www.biddaro.com',
     },
   };
 

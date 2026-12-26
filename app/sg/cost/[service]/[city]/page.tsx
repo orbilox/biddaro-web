@@ -50,11 +50,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `best ${svc.name.toLowerCase()} contractors ${district}`,
       `${svc.name.toLowerCase()} cost ${region} Singapore`,
     ],
-    alternates: { canonical: `https://biddaro.com/sg/cost/${svc.slug}/${districtData.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/sg/cost/${svc.slug}/${districtData.slug}` },
     openGraph: {
       title,
       description: desc,
-      url: `https://biddaro.com/sg/cost/${svc.slug}/${districtData.slug}`,
+      url: `https://www.biddaro.com/sg/cost/${svc.slug}/${districtData.slug}`,
       type: 'website',
     },
   };
@@ -79,10 +79,10 @@ export default function SGCostDistrictPage({ params }: Props) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'SG Cost Guides', item: 'https://biddaro.com/sg/cost' },
-        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://biddaro.com/sg/cost/${svc.slug}` },
-        { '@type': 'ListItem', position: 4, name: district, item: `https://biddaro.com/sg/cost/${svc.slug}/${districtData.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'SG Cost Guides', item: 'https://www.biddaro.com/sg/cost' },
+        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://www.biddaro.com/sg/cost/${svc.slug}` },
+        { '@type': 'ListItem', position: 4, name: district, item: `https://www.biddaro.com/sg/cost/${svc.slug}/${districtData.slug}` },
       ],
     },
     {
@@ -90,10 +90,10 @@ export default function SGCostDistrictPage({ params }: Props) {
       '@type': 'Service',
       name: `${svc.name} in ${district}`,
       description: r(svc.metaDesc),
-      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
       areaServed: { '@type': 'Place', name: district, containedInPlace: { '@type': 'AdministrativeArea', name: region.name, containedInPlace: { '@type': 'Country', name: 'Singapore' } } },
       priceRange: `${svc.avgLow} – ${svc.avgHigh} ${svc.avgUnit}`,
-      url: `https://biddaro.com/sg/cost/${svc.slug}/${districtData.slug}`,
+      url: `https://www.biddaro.com/sg/cost/${svc.slug}/${districtData.slug}`,
     },
     {
       '@context': 'https://schema.org',

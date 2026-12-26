@@ -19,11 +19,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: item.metaTitle,
     description: item.metaDescription,
     keywords: item.tags,
-    alternates: { canonical: `https://biddaro.com/loans/glossary/${item.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/loans/glossary/${item.slug}` },
     openGraph: {
       title: item.metaTitle,
       description: item.metaDescription,
-      url: `https://biddaro.com/loans/glossary/${item.slug}`,
+      url: `https://www.biddaro.com/loans/glossary/${item.slug}`,
       type: 'article',
     },
   };
@@ -37,10 +37,10 @@ export default function GlossaryTermPage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: 'Glossary', item: 'https://biddaro.com/loans/glossary' },
-      { '@type': 'ListItem', position: 4, name: item.term, item: `https://biddaro.com/loans/glossary/${item.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: 'Glossary', item: 'https://www.biddaro.com/loans/glossary' },
+      { '@type': 'ListItem', position: 4, name: item.term, item: `https://www.biddaro.com/loans/glossary/${item.slug}` },
     ],
   };
 
@@ -49,7 +49,7 @@ export default function GlossaryTermPage({ params }: Props) {
     '@type': 'DefinedTerm',
     name: item.term,
     description: item.shortDef,
-    inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Biddaro Loan Glossary', url: 'https://biddaro.com/loans/glossary' },
+    inDefinedTermSet: { '@type': 'DefinedTermSet', name: 'Biddaro Loan Glossary', url: 'https://www.biddaro.com/loans/glossary' },
   };
 
   const faqSchema = {

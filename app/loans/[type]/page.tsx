@@ -40,11 +40,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `best ${loan.name.toLowerCase()} india ${new Date().getFullYear()}`,
       `${loan.name.toLowerCase()} without collateral`,
     ],
-    alternates: { canonical: `https://biddaro.com/loans/${loan.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/loans/${loan.slug}` },
     openGraph: {
       title,
       description: desc,
-      url: `https://biddaro.com/loans/${loan.slug}`,
+      url: `https://www.biddaro.com/loans/${loan.slug}`,
       type: 'website',
     },
   };
@@ -121,9 +121,9 @@ export default function LoanTypePage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home',  item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: loan.name, item: `https://biddaro.com/loans/${loan.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home',  item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: loan.name, item: `https://www.biddaro.com/loans/${loan.slug}` },
     ],
   };
 
@@ -136,7 +136,7 @@ export default function LoanTypePage({ params }: Props) {
     amount: { '@type': 'MonetaryAmount', minValue: loan.minAmountRaw, maxValue: loan.maxAmountRaw },
     annualPercentageRate: loan.interestRateRaw,
     loanRepaymentForm: { '@type': 'RepaymentSpecification', loanPaymentAmount: { '@type': 'MonetaryAmount', currency: 'INR' } },
-    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
   };
 
   const financialProductSchema = {
@@ -144,7 +144,7 @@ export default function LoanTypePage({ params }: Props) {
     '@type': 'FinancialProduct',
     name: `Biddaro ${loan.name}`,
     description: `${loan.name} at ${loan.interestRate} — up to ${loan.maxAmount} — Apply online in India via Biddaro`,
-    url: `https://biddaro.com/loans/${loan.slug}`,
+    url: `https://www.biddaro.com/loans/${loan.slug}`,
     feesAndCommissionsSpecification: '₹100 per month subscription fee — cancel anytime',
     interestRate: loan.interestRateRaw / 12,
     annualPercentageRate: loan.interestRateRaw,
@@ -157,8 +157,8 @@ export default function LoanTypePage({ params }: Props) {
     provider: {
       '@type': 'Organization',
       name: 'Biddaro',
-      url: 'https://biddaro.com',
-      logo: 'https://biddaro.com/icons/icon-192.png',
+      url: 'https://www.biddaro.com',
+      logo: 'https://www.biddaro.com/icons/icon-192.png',
       contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', areaServed: 'IN' },
     },
     areaServed: { '@type': 'Country', name: 'India' },
@@ -168,7 +168,7 @@ export default function LoanTypePage({ params }: Props) {
       priceCurrency: 'INR',
       priceSpecification: { '@type': 'RecurringChargeSpecification', frequency: 'Monthly' },
       availability: 'https://schema.org/InStock',
-      url: 'https://biddaro.com/loan-apply',
+      url: 'https://www.biddaro.com/loan-apply',
     },
   };
 
@@ -179,7 +179,7 @@ export default function LoanTypePage({ params }: Props) {
       '@type': 'SpeakableSpecification',
       cssSelector: ['.rate-highlight', '.emi-summary', 'h1'],
     },
-    url: `https://biddaro.com/loans/${loan.slug}`,
+    url: `https://www.biddaro.com/loans/${loan.slug}`,
   };
 
   const r = (str: string) => str.replace(/\{city\}/g, 'India');

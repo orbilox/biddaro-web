@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: 'AI Construction Tools India | Biddaro',
     description:
       'Free AI-powered tools for every stage of your home construction or renovation project in India.',
-    url: 'https://biddaro.com/ai',
+    url: 'https://www.biddaro.com/ai',
   },
 };
 

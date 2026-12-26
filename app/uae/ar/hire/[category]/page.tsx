@@ -18,14 +18,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!cat) return {};
   const title = `توظيف ${cat.plural} في الإمارات – أفضل ${cat.name} موثقون | بيداروا`;
   const description = `ابحث عن ${cat.plural} في جميع إمارات الإمارات. احصل على عروض أسعار مجانية من ${cat.name} موثقين. متوسط الأسعار ${cat.avgRate}.`;
-  const url = `https://biddaro.com/uae/ar/hire/${cat.slug}`;
+  const url = `https://www.biddaro.com/uae/ar/hire/${cat.slug}`;
   return {
     title, description,
     keywords: [`${cat.name} الإمارات`, `توظيف ${cat.plural}`, `${cat.name} دبي`, `${cat.name} أبوظبي`, `أفضل ${cat.name} الإمارات`],
     alternates: {
       canonical: url,
       languages: {
-        'en-AE': `https://biddaro.com/uae/hire/${cat.slug}`,
+        'en-AE': `https://www.biddaro.com/uae/hire/${cat.slug}`,
         'ar-AE': url,
       },
     },
@@ -34,14 +34,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 function JsonLd({ cat }: { cat: NonNullable<ReturnType<typeof getUAECategoryAR>> }) {
-  const url = `https://biddaro.com/uae/ar/hire/${cat.slug}`;
+  const url = `https://www.biddaro.com/uae/ar/hire/${cat.slug}`;
   const schema = [
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'مقاولو الإمارات', item: 'https://biddaro.com/uae/ar/hire' },
+        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'مقاولو الإمارات', item: 'https://www.biddaro.com/uae/ar/hire' },
         { '@type': 'ListItem', position: 3, name: cat.plural, item: url },
       ],
     },
@@ -50,7 +50,7 @@ function JsonLd({ cat }: { cat: NonNullable<ReturnType<typeof getUAECategoryAR>>
       '@type': 'Service',
       name: `خدمات ${cat.name} في الإمارات`,
       description: cat.shortDesc,
-      provider: { '@type': 'Organization', name: 'بيداروا', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'بيداروا', url: 'https://www.biddaro.com' },
       areaServed: { '@type': 'Country', name: 'United Arab Emirates' },
       inLanguage: 'ar',
     },

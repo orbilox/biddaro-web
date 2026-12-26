@@ -8,7 +8,7 @@ import { Footer } from '@/components/layout/Footer';
 export const metadata: Metadata = {
   title: 'Loan Glossary India — Financial Terms Explained Simply | Biddaro',
   description: 'Complete loan glossary — EMI, CIBIL, LTV, moratorium, foreclosure, DPD, NACH, NOC and 40+ more financial terms explained in simple language with examples.',
-  alternates: { canonical: 'https://biddaro.com/loans/glossary' },
+  alternates: { canonical: 'https://www.biddaro.com/loans/glossary' },
 };
 
 export default function GlossaryIndexPage() {

@@ -18,8 +18,8 @@ export async function generateMetadata(
   return {
     title: seg.metaTitle,
     description: seg.metaDescription,
-    alternates: { canonical: `https://biddaro.com/erp/for/${slug}` },
-    openGraph: { title: seg.metaTitle, description: seg.metaDescription, url: `https://biddaro.com/erp/for/${slug}` },
+    alternates: { canonical: `https://www.biddaro.com/erp/for/${slug}` },
+    openGraph: { title: seg.metaTitle, description: seg.metaDescription, url: `https://www.biddaro.com/erp/for/${slug}` },
     twitter: { card: 'summary_large_image', site: '@biddaro' },
   };
 }
@@ -35,9 +35,9 @@ export default async function ErpSegmentPage(
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://biddaro.com/erp' },
-      { '@type': 'ListItem', position: 3, name: seg.name, item: `https://biddaro.com/erp/for/${slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://www.biddaro.com/erp' },
+      { '@type': 'ListItem', position: 3, name: seg.name, item: `https://www.biddaro.com/erp/for/${slug}` },
     ],
   };
 

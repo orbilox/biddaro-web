@@ -13,16 +13,16 @@ export const metadata: Metadata = {
     'كهربائي الشارقة', 'مقاول ترميم الإمارات', 'بيداروا الإمارات',
   ],
   alternates: {
-    canonical: 'https://biddaro.com/uae/ar/hire',
+    canonical: 'https://www.biddaro.com/uae/ar/hire',
     languages: {
-      'en-AE': 'https://biddaro.com/uae/hire',
-      'ar-AE': 'https://biddaro.com/uae/ar/hire',
+      'en-AE': 'https://www.biddaro.com/uae/hire',
+      'ar-AE': 'https://www.biddaro.com/uae/ar/hire',
     },
   },
   openGraph: {
     title: 'ابحث عن أفضل مقاولين في الإمارات | بيداروا',
     description: 'تواصل مع أكثر من 500 مقاول موثق في جميع إمارات الإمارات. أنشئ مشروعك مجاناً اليوم.',
-    url: 'https://biddaro.com/uae/ar/hire',
+    url: 'https://www.biddaro.com/uae/ar/hire',
     type: 'website',
     locale: 'ar_AE',
   },
@@ -35,16 +35,16 @@ function JsonLd() {
       '@type': 'WebPage',
       name: 'ابحث عن مقاولين في الإمارات | بيداروا',
       description: 'تصفح المقاولين حسب التخصص والإمارة في دولة الإمارات العربية المتحدة.',
-      url: 'https://biddaro.com/uae/ar/hire',
+      url: 'https://www.biddaro.com/uae/ar/hire',
       inLanguage: 'ar',
     },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'الإمارات', item: 'https://biddaro.com/uae/ar/hire' },
-        { '@type': 'ListItem', position: 3, name: 'ابحث عن مقاولين', item: 'https://biddaro.com/uae/ar/hire' },
+        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'الإمارات', item: 'https://www.biddaro.com/uae/ar/hire' },
+        { '@type': 'ListItem', position: 3, name: 'ابحث عن مقاولين', item: 'https://www.biddaro.com/uae/ar/hire' },
       ],
     },
   ];

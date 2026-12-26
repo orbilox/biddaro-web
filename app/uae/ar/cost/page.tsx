@@ -13,16 +13,16 @@ export const metadata: Metadata = {
     'تكلفة تكييف الإمارات', 'أسعار دهانات الشارقة', 'تكاليف البناء الإمارات 2026',
   ],
   alternates: {
-    canonical: 'https://biddaro.com/uae/ar/cost',
+    canonical: 'https://www.biddaro.com/uae/ar/cost',
     languages: {
-      'en-AE': 'https://biddaro.com/uae/cost',
-      'ar-AE': 'https://biddaro.com/uae/ar/cost',
+      'en-AE': 'https://www.biddaro.com/uae/cost',
+      'ar-AE': 'https://www.biddaro.com/uae/ar/cost',
     },
   },
   openGraph: {
     title: 'أسعار البناء في الإمارات 2026 | بيداروا',
     description: 'دليل أسعار شامل لجميع خدمات البناء في الإمارات بالدرهم الإماراتي.',
-    url: 'https://biddaro.com/uae/ar/cost',
+    url: 'https://www.biddaro.com/uae/ar/cost',
     type: 'website',
     locale: 'ar_AE',
   },

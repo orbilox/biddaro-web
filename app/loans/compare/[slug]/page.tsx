@@ -23,11 +23,11 @@ export async function generateMetadata({
     title: cmp.metaTitle,
     description: cmp.metaDescription,
     keywords: cmp.tags,
-    alternates: { canonical: `https://biddaro.com/loans/compare/${cmp.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/loans/compare/${cmp.slug}` },
     openGraph: {
       title: cmp.metaTitle,
       description: cmp.metaDescription,
-      url: `https://biddaro.com/loans/compare/${cmp.slug}`,
+      url: `https://www.biddaro.com/loans/compare/${cmp.slug}`,
       type: 'article',
       siteName: 'Biddaro',
     },
@@ -57,10 +57,10 @@ export default function LoanComparePage({ params }: { params: { slug: string } }
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home',          item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans',         item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: 'Compare Loans', item: 'https://biddaro.com/loans/compare' },
-      { '@type': 'ListItem', position: 4, name: cmp.title,       item: `https://biddaro.com/loans/compare/${cmp.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home',          item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans',         item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: 'Compare Loans', item: 'https://www.biddaro.com/loans/compare' },
+      { '@type': 'ListItem', position: 4, name: cmp.title,       item: `https://www.biddaro.com/loans/compare/${cmp.slug}` },
     ],
   };
 
@@ -79,11 +79,11 @@ export default function LoanComparePage({ params }: { params: { slug: string } }
     '@type': 'Article',
     headline: cmp.title,
     description: cmp.metaDescription,
-    author: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
-    publisher: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+    author: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
+    publisher: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
     datePublished: '2025-05-01',
     dateModified: new Date().toISOString().split('T')[0],
-    mainEntityOfPage: `https://biddaro.com/loans/compare/${cmp.slug}`,
+    mainEntityOfPage: `https://www.biddaro.com/loans/compare/${cmp.slug}`,
   };
 
   return (

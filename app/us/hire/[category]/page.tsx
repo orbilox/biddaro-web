@@ -25,11 +25,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `${cat.name.toLowerCase()} contractors near me`,
       'Biddaro contractors',
     ],
-    alternates: { canonical: `https://biddaro.com/us/hire/${cat.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/us/hire/${cat.slug}` },
     openGraph: {
       title: `${cat.plural} in USA | Biddaro`,
       description: `Find verified ${cat.plural.toLowerCase()} across the USA. Post free, get bids fast.`,
-      url: `https://biddaro.com/us/hire/${cat.slug}`,
+      url: `https://www.biddaro.com/us/hire/${cat.slug}`,
       type: 'website',
     },
   };
@@ -42,10 +42,10 @@ function JsonLd({ cat }: { cat: ReturnType<typeof getUSACategory> }) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'USA', item: 'https://biddaro.com/us' },
-        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://biddaro.com/us/hire' },
-        { '@type': 'ListItem', position: 4, name: cat.plural, item: `https://biddaro.com/us/hire/${cat.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'USA', item: 'https://www.biddaro.com/us' },
+        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://www.biddaro.com/us/hire' },
+        { '@type': 'ListItem', position: 4, name: cat.plural, item: `https://www.biddaro.com/us/hire/${cat.slug}` },
       ],
     },
     {
@@ -53,7 +53,7 @@ function JsonLd({ cat }: { cat: ReturnType<typeof getUSACategory> }) {
       '@type': 'Service',
       name: cat.name,
       description: cat.longDesc.replace('{state}', 'USA'),
-      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
       areaServed: { '@type': 'Country', name: 'United States' },
     },
   ];

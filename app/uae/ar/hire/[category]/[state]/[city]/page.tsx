@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const title = `أفضل ${cat.plural} في ${city.name}، ${loc.name} – توظيف محترفين محليين | بيداروا`;
   const description = `هل تبحث عن ${cat.plural} في ${city.name}؟ أنشئ مشروع ${cat.name} مجاناً على بيداروا واحصل على عروض من مقاولين موثقين في ${city.name}، ${loc.name} خلال ساعات.`;
-  const url = `https://biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}/${city.slug}`;
+  const url = `https://www.biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}/${city.slug}`;
 
   return {
     title,
@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: url,
       languages: {
-        'en-AE': `https://biddaro.com/uae/hire/${cat.slug}/${loc.slug}/${city.slug}`,
+        'en-AE': `https://www.biddaro.com/uae/hire/${cat.slug}/${loc.slug}/${city.slug}`,
         'ar-AE': url,
       },
     },
@@ -70,16 +70,16 @@ function JsonLd({
   loc: NonNullable<ReturnType<typeof getUAELocationAR>>;
   city: NonNullable<ReturnType<typeof getUAECityAR>>;
 }) {
-  const url = `https://biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}/${city.slug}`;
+  const url = `https://www.biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}/${city.slug}`;
   const schema = [
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'مقاولو الإمارات', item: 'https://biddaro.com/uae/ar/hire' },
-        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://biddaro.com/uae/ar/hire/${cat.slug}` },
-        { '@type': 'ListItem', position: 4, name: loc.name, item: `https://biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'مقاولو الإمارات', item: 'https://www.biddaro.com/uae/ar/hire' },
+        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://www.biddaro.com/uae/ar/hire/${cat.slug}` },
+        { '@type': 'ListItem', position: 4, name: loc.name, item: `https://www.biddaro.com/uae/ar/hire/${cat.slug}/${loc.slug}` },
         { '@type': 'ListItem', position: 5, name: city.name, item: url },
       ],
     },
@@ -88,7 +88,7 @@ function JsonLd({
       '@type': 'Service',
       name: `خدمات ${cat.name} في ${city.name}`,
       description: cat.longDesc.replace(/\{state\}/g, city.name),
-      provider: { '@type': 'Organization', name: 'بيداروا', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'بيداروا', url: 'https://www.biddaro.com' },
       areaServed: {
         '@type': 'City',
         name: city.name,

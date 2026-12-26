@@ -26,11 +26,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: topic.metaTitle,
     description: topic.metaDescription,
     keywords: topic.tags,
-    alternates: { canonical: `https://biddaro.com/loans/faq/${topic.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/loans/faq/${topic.slug}` },
     openGraph: {
       title: topic.metaTitle,
       description: topic.metaDescription,
-      url: `https://biddaro.com/loans/faq/${topic.slug}`,
+      url: `https://www.biddaro.com/loans/faq/${topic.slug}`,
       type: 'article',
     },
   };
@@ -45,10 +45,10 @@ function buildSchemas(topic: ReturnType<typeof getLoanFaqTopic>) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: 'FAQ', item: 'https://biddaro.com/loans/faq' },
-      { '@type': 'ListItem', position: 4, name: topic.title, item: `https://biddaro.com/loans/faq/${topic.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: 'FAQ', item: 'https://www.biddaro.com/loans/faq' },
+      { '@type': 'ListItem', position: 4, name: topic.title, item: `https://www.biddaro.com/loans/faq/${topic.slug}` },
     ],
   };
 
@@ -70,19 +70,19 @@ function buildSchemas(topic: ReturnType<typeof getLoanFaqTopic>) {
     '@type': 'Article',
     headline: topic.title,
     description: topic.metaDescription,
-    url: `https://biddaro.com/loans/faq/${topic.slug}`,
+    url: `https://www.biddaro.com/loans/faq/${topic.slug}`,
     datePublished: '2025-01-01',
     dateModified: new Date().toISOString().split('T')[0],
     author: {
       '@type': 'Organization',
       name: 'Biddaro',
-      url: 'https://biddaro.com',
+      url: 'https://www.biddaro.com',
     },
     publisher: {
       '@type': 'Organization',
       name: 'Biddaro',
-      url: 'https://biddaro.com',
-      logo: { '@type': 'ImageObject', url: 'https://biddaro.com/icons/icon-192.png' },
+      url: 'https://www.biddaro.com',
+      logo: { '@type': 'ImageObject', url: 'https://www.biddaro.com/icons/icon-192.png' },
     },
     keywords: topic.tags.join(', '),
   };

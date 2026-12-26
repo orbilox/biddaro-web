@@ -5,7 +5,7 @@ import { Cookie, ChevronRight, CheckCircle } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Cookie Policy | Biddaro',
   description: 'Learn how Biddaro uses cookies and similar tracking technologies. Understand what cookies we use, why we use them, and how to manage your preferences.',
-  alternates: { canonical: 'https://biddaro.com/cookie-policy' },
+  alternates: { canonical: 'https://www.biddaro.com/cookie-policy' },
   robots: { index: true, follow: true },
 };
 

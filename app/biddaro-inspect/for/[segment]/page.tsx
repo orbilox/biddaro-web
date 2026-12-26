@@ -20,11 +20,11 @@ export async function generateMetadata(
     title: industry.metaTitle,
     description: industry.metaDescription,
     keywords: industry.keywords?.join(', '),
-    alternates: { canonical: `https://biddaro.com/biddaro-inspect/for/${slug}` },
+    alternates: { canonical: `https://www.biddaro.com/biddaro-inspect/for/${slug}` },
     openGraph: {
       title: industry.metaTitle,
       description: industry.metaDescription,
-      url: `https://biddaro.com/biddaro-inspect/for/${slug}`,
+      url: `https://www.biddaro.com/biddaro-inspect/for/${slug}`,
     },
     twitter: { card: 'summary_large_image', site: '@biddaro' },
   };
@@ -44,7 +44,7 @@ export default async function InspectIndustryPage(
     applicationCategory: 'BusinessApplication',
     operatingSystem: 'Web, iOS, Android',
     description: industry.metaDescription,
-    url: `https://biddaro.com/biddaro-inspect/for/${slug}`,
+    url: `https://www.biddaro.com/biddaro-inspect/for/${slug}`,
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR', description: 'Free trial available' },
   };
 
@@ -62,9 +62,9 @@ export default async function InspectIndustryPage(
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://biddaro.com/biddaro-inspect' },
-      { '@type': 'ListItem', position: 3, name: industry.name, item: `https://biddaro.com/biddaro-inspect/for/${slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://www.biddaro.com/biddaro-inspect' },
+      { '@type': 'ListItem', position: 3, name: industry.name, item: `https://www.biddaro.com/biddaro-inspect/for/${slug}` },
     ],
   };
 

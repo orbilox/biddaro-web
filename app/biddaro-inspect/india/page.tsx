@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { INSPECT_INDIA_CITIES, INSPECT_FAQS } from '@/lib/inspect-seo-data';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://biddaro.com'),
+  metadataBase: new URL('https://www.biddaro.com'),
   title: 'Construction Inspection Report Software in India | Biddaro Inspect AI',
   description:
     'Biddaro Inspect is the leading AI-powered inspection report software used by 500+ contractors across India. Capture on site, AI writes the report — Word & PDF export in minutes.',
@@ -17,11 +17,11 @@ export const metadata: Metadata = {
     'inspection checklist app India',
     'AI inspection software India',
   ],
-  alternates: { canonical: 'https://biddaro.com/biddaro-inspect/india' },
+  alternates: { canonical: 'https://www.biddaro.com/biddaro-inspect/india' },
   openGraph: {
     title: 'Construction Inspection Software in India | Biddaro',
     description: 'AI-powered inspection reports for Indian contractors — capture on site, report in minutes.',
-    url: 'https://biddaro.com/biddaro-inspect/india',
+    url: 'https://www.biddaro.com/biddaro-inspect/india',
     siteName: 'Biddaro',
     type: 'website',
   },
@@ -43,9 +43,9 @@ const breadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-    { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://biddaro.com/biddaro-inspect' },
-    { '@type': 'ListItem', position: 3, name: 'India', item: 'https://biddaro.com/biddaro-inspect/india' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+    { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://www.biddaro.com/biddaro-inspect' },
+    { '@type': 'ListItem', position: 3, name: 'India', item: 'https://www.biddaro.com/biddaro-inspect/india' },
   ],
 };
 

@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const title = `${cat.plural} in ${loc.name} – Hire Top ${cat.name} Contractors | Biddaro`;
   const description = `Find verified ${cat.plural.toLowerCase()} in ${loc.name}. Post your ${cat.name.toLowerCase()} job free on Biddaro and receive competitive bids within hours. Secure escrow payments included.`;
-  const url = `https://biddaro.com/au/hire/${cat.slug}/${loc.slug}`;
+  const url = `https://www.biddaro.com/au/hire/${cat.slug}/${loc.slug}`;
 
   return {
     title,
@@ -61,7 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 function JsonLd({ cat, loc }: { cat: NonNullable<ReturnType<typeof getAUCategory>>; loc: NonNullable<ReturnType<typeof getAULocationBySlug>> }) {
-  const url = `https://biddaro.com/au/hire/${cat.slug}/${loc.slug}`;
+  const url = `https://www.biddaro.com/au/hire/${cat.slug}/${loc.slug}`;
   const faqs = cat.faqs.map((faq) => ({
     '@type': 'Question',
     name: faq.q.replace(/\{state\}/g, loc.name),
@@ -76,10 +76,10 @@ function JsonLd({ cat, loc }: { cat: NonNullable<ReturnType<typeof getAUCategory
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'Australia', item: 'https://biddaro.com/au' },
-        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://biddaro.com/au/hire' },
-        { '@type': 'ListItem', position: 4, name: cat.plural, item: `https://biddaro.com/au/hire/${cat.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'Australia', item: 'https://www.biddaro.com/au' },
+        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://www.biddaro.com/au/hire' },
+        { '@type': 'ListItem', position: 4, name: cat.plural, item: `https://www.biddaro.com/au/hire/${cat.slug}` },
         { '@type': 'ListItem', position: 5, name: loc.name, item: url },
       ],
     },
@@ -88,7 +88,7 @@ function JsonLd({ cat, loc }: { cat: NonNullable<ReturnType<typeof getAUCategory
       '@type': 'Service',
       name: `${cat.name} Services in ${loc.name}`,
       description: cat.longDesc.replace(/\{state\}/g, loc.name),
-      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
       areaServed: { '@type': 'State', name: loc.name, containedInPlace: { '@type': 'Country', name: 'Australia' } },
       url,
     },

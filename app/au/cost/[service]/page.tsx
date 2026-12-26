@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title, description: desc,
     keywords: [`${svc.name} cost Australia`, `${svc.name} rates 2026`, `${svc.name} cost per sq ft Australia`, 'AUD construction cost'],
-    alternates: { canonical: `https://biddaro.com/au/cost/${svc.slug}` },
-    openGraph: { title, description: desc, url: `https://biddaro.com/au/cost/${svc.slug}`, type: 'website' },
+    alternates: { canonical: `https://www.biddaro.com/au/cost/${svc.slug}` },
+    openGraph: { title, description: desc, url: `https://www.biddaro.com/au/cost/${svc.slug}`, type: 'website' },
   };
 }
 
@@ -33,9 +33,9 @@ export default function USCostServicePage({ params }: Props) {
   const schema = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'Australia Cost Guides', item: 'https://biddaro.com/au/cost' },
-        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://biddaro.com/au/cost/${svc.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'Australia Cost Guides', item: 'https://www.biddaro.com/au/cost' },
+        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://www.biddaro.com/au/cost/${svc.slug}` },
       ],
     },
     { '@context': 'https://schema.org', '@type': 'FAQPage',

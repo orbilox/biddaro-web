@@ -50,8 +50,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `business loan ${loc.name.toLowerCase()}`,
       `best loan interest rate ${loc.name.toLowerCase()} ${yr}`,
     ],
-    alternates: { canonical: `https://biddaro.com/loans/state/${loc.slug}` },
-    openGraph: { title, description, url: `https://biddaro.com/loans/state/${loc.slug}`, type: 'website' },
+    alternates: { canonical: `https://www.biddaro.com/loans/state/${loc.slug}` },
+    openGraph: { title, description, url: `https://www.biddaro.com/loans/state/${loc.slug}`, type: 'website' },
   };
 }
 
@@ -65,9 +65,9 @@ export default function LoansStateHubPage({ params }: Props) {
   const breadcrumbSchema = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: `Loans in ${loc.name}`, item: `https://biddaro.com/loans/state/${loc.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: `Loans in ${loc.name}`, item: `https://www.biddaro.com/loans/state/${loc.slug}` },
     ],
   };
   const faqSchema = {
@@ -77,9 +77,9 @@ export default function LoansStateHubPage({ params }: Props) {
   const financialServiceSchema = {
     '@context': 'https://schema.org', '@type': 'FinancialService',
     name: `Biddaro Loans — ${loc.name}`,
-    url: `https://biddaro.com/loans/state/${loc.slug}`,
+    url: `https://www.biddaro.com/loans/state/${loc.slug}`,
     areaServed: { '@type': 'State', name: loc.name, containedInPlace: { '@type': 'Country', name: 'India' } },
-    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
   };
 
   return (

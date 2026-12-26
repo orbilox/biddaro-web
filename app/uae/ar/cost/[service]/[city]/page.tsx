@@ -39,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const emirate = cityData.emirate.name;
   const title = `تكلفة ${svc.name} في ${city} ${new Date().getFullYear()} – أسعار وتقديرات | بيداروا`;
   const desc = svc.metaDesc.replace(/\{city\}/g, city);
-  const url = `https://biddaro.com/uae/ar/cost/${svc.slug}/${params.city}`;
+  const url = `https://www.biddaro.com/uae/ar/cost/${svc.slug}/${params.city}`;
 
   return {
     title, description: desc,
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: url,
       languages: {
-        'en-AE': `https://biddaro.com/uae/cost/${svc.slug}/${params.city}`,
+        'en-AE': `https://www.biddaro.com/uae/cost/${svc.slug}/${params.city}`,
         'ar-AE': url,
       },
     },
@@ -64,15 +64,15 @@ function JsonLd({
   emirateName: string;
   citySlug: string;
 }) {
-  const url = `https://biddaro.com/uae/ar/cost/${svc.slug}/${citySlug}`;
+  const url = `https://www.biddaro.com/uae/ar/cost/${svc.slug}/${citySlug}`;
   const schema = [
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'دليل الأسعار', item: 'https://biddaro.com/uae/ar/cost' },
-        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://biddaro.com/uae/ar/cost/${svc.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'الرئيسية', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'دليل الأسعار', item: 'https://www.biddaro.com/uae/ar/cost' },
+        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://www.biddaro.com/uae/ar/cost/${svc.slug}` },
         { '@type': 'ListItem', position: 4, name: cityName, item: url },
       ],
     },

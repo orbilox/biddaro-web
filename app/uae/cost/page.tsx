@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   title: 'Construction Cost Guide UAE 2026 \u2013 Rates & Estimates | Biddaro',
   description: 'Accurate construction cost guides for UAE 2026. Find out how much villa construction, plumbing, painting, flooring, electrical work costs in your city across all emirates.',
   keywords: ['construction cost UAE', 'villa construction cost per sq ft UAE', 'plumber rates Dubai', 'painting cost Abu Dhabi', 'renovation cost UAE 2026'],
-  alternates: { canonical: 'https://biddaro.com/uae/cost' },
+  alternates: { canonical: 'https://www.biddaro.com/uae/cost' },
   openGraph: {
     title: 'Construction Cost Guide UAE 2026 | Biddaro',
     description: 'Detailed cost breakdowns for every construction service across the UAE.',
-    url: 'https://biddaro.com/uae/cost', type: 'website',
+    url: 'https://www.biddaro.com/uae/cost', type: 'website',
   },
 };
 
@@ -21,14 +21,14 @@ function JsonLd() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-          { '@type': 'ListItem', position: 2, name: 'UAE Cost Guides', item: 'https://biddaro.com/uae/cost' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+          { '@type': 'ListItem', position: 2, name: 'UAE Cost Guides', item: 'https://www.biddaro.com/uae/cost' },
         ],
       },
       { '@context': 'https://schema.org', '@type': 'WebPage',
         name: 'Construction Cost Guide UAE 2026',
         description: 'Comprehensive construction cost guide for all UAE emirates and cities.',
-        url: 'https://biddaro.com/uae/cost',
+        url: 'https://www.biddaro.com/uae/cost',
       },
     ]) }} />
   );

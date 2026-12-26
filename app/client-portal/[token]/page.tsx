@@ -303,7 +303,7 @@ export default function ClientPortalPage() {
             This client portal is read-only and managed by {data.inspectorName}
           </p>
           <a
-            href="https://biddaro.com"
+            href="https://www.biddaro.com"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 text-xs text-gray-300 hover:text-gray-500 mt-1 transition-colors"

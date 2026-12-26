@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: { city: string } })
   const city = getInspectCity(params.city);
   if (!city) return {};
   return {
-    metadataBase: new URL('https://biddaro.com'),
+    metadataBase: new URL('https://www.biddaro.com'),
     title: `Inspection Report Software in ${city.name} | Biddaro Inspect AI`,
     description: `AI-powered construction inspection report software in ${city.name}, ${city.state}. Capture photos and notes on site — report ready in 5 minutes. Used by contractors across ${city.state}.`,
     keywords: [
@@ -22,11 +22,11 @@ export async function generateMetadata({ params }: { params: { city: string } })
       `field inspection software ${city.state}`,
       `inspection checklist app ${city.name}`,
     ],
-    alternates: { canonical: `https://biddaro.com/biddaro-inspect/india/${city.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/biddaro-inspect/india/${city.slug}` },
     openGraph: {
       title: `Inspection Report Software in ${city.name} | Biddaro`,
       description: `AI inspection reports for contractors in ${city.name}. Capture on site, report in minutes.`,
-      url: `https://biddaro.com/biddaro-inspect/india/${city.slug}`,
+      url: `https://www.biddaro.com/biddaro-inspect/india/${city.slug}`,
       siteName: 'Biddaro',
       type: 'website',
     },
@@ -60,10 +60,10 @@ export default function InspectCityPage({ params }: { params: { city: string } }
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://biddaro.com/biddaro-inspect' },
-      { '@type': 'ListItem', position: 3, name: 'India', item: 'https://biddaro.com/biddaro-inspect/india' },
-      { '@type': 'ListItem', position: 4, name: city.name, item: `https://biddaro.com/biddaro-inspect/india/${city.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://www.biddaro.com/biddaro-inspect' },
+      { '@type': 'ListItem', position: 3, name: 'India', item: 'https://www.biddaro.com/biddaro-inspect/india' },
+      { '@type': 'ListItem', position: 4, name: city.name, item: `https://www.biddaro.com/biddaro-inspect/india/${city.slug}` },
     ],
   };
 

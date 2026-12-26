@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   title: 'Construction Cost Guide USA 2026 – Rates & Estimates | Biddaro',
   description: 'Accurate construction cost guides for USA 2026. Find out how much house construction, plumbing, painting, flooring, electrical work costs in your city.',
   keywords: ['construction cost USA', 'house construction cost per sq ft', 'plumber rates USA', 'painting cost USA', 'renovation cost USA 2026'],
-  alternates: { canonical: 'https://biddaro.com/us/cost' },
+  alternates: { canonical: 'https://www.biddaro.com/us/cost' },
   openGraph: {
     title: 'Construction Cost Guide USA 2026 | Biddaro',
     description: 'Detailed cost breakdowns for every construction service across the United States.',
-    url: 'https://biddaro.com/us/cost', type: 'website',
+    url: 'https://www.biddaro.com/us/cost', type: 'website',
   },
 };
 
@@ -21,15 +21,15 @@ function JsonLd() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-          { '@type': 'ListItem', position: 2, name: 'USA', item: 'https://biddaro.com/us' },
-          { '@type': 'ListItem', position: 3, name: 'Cost Guides', item: 'https://biddaro.com/us/cost' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+          { '@type': 'ListItem', position: 2, name: 'USA', item: 'https://www.biddaro.com/us' },
+          { '@type': 'ListItem', position: 3, name: 'Cost Guides', item: 'https://www.biddaro.com/us/cost' },
         ],
       },
       { '@context': 'https://schema.org', '@type': 'WebPage',
         name: 'Construction Cost Guide USA 2026',
         description: 'Comprehensive construction cost guide for all US cities and states.',
-        url: 'https://biddaro.com/us/cost',
+        url: 'https://www.biddaro.com/us/cost',
       },
     ]) }} />
   );

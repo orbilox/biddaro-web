@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     'plumbers near me Singapore', 'electricians Singapore', 'renovation contractors Singapore',
     'Biddaro marketplace Singapore', 'BCA licensed contractors',
   ],
-  alternates: { canonical: 'https://biddaro.com/sg/hire' },
+  alternates: { canonical: 'https://www.biddaro.com/sg/hire' },
   openGraph: {
     title: 'Find Top Construction Contractors in Singapore | Biddaro',
     description: 'Connect with 500+ verified contractors across all Singapore regions. Post a job free today.',
-    url: 'https://biddaro.com/sg/hire',
+    url: 'https://www.biddaro.com/sg/hire',
     type: 'website',
   },
 };
@@ -29,15 +29,15 @@ function JsonLd() {
       '@type': 'WebPage',
       name: 'Find Construction Contractors in Singapore',
       description: 'Browse contractors by category and location across Singapore.',
-      url: 'https://biddaro.com/sg/hire',
+      url: 'https://www.biddaro.com/sg/hire',
     },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'Singapore', item: 'https://biddaro.com/sg' },
-        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://biddaro.com/sg/hire' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'Singapore', item: 'https://www.biddaro.com/sg' },
+        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://www.biddaro.com/sg/hire' },
       ],
     },
   ];

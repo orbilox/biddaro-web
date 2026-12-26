@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title, description: desc,
     keywords: [`${svc.name} cost Canada`, `${svc.name} rates 2026`, `${svc.name} cost per sq ft Canada`, 'CAD construction cost'],
-    alternates: { canonical: `https://biddaro.com/ca/cost/${svc.slug}` },
-    openGraph: { title, description: desc, url: `https://biddaro.com/ca/cost/${svc.slug}`, type: 'website' },
+    alternates: { canonical: `https://www.biddaro.com/ca/cost/${svc.slug}` },
+    openGraph: { title, description: desc, url: `https://www.biddaro.com/ca/cost/${svc.slug}`, type: 'website' },
   };
 }
 
@@ -33,9 +33,9 @@ export default function USCostServicePage({ params }: Props) {
   const schema = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'Canada Cost Guides', item: 'https://biddaro.com/ca/cost' },
-        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://biddaro.com/ca/cost/${svc.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'Canada Cost Guides', item: 'https://www.biddaro.com/ca/cost' },
+        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://www.biddaro.com/ca/cost/${svc.slug}` },
       ],
     },
     { '@context': 'https://schema.org', '@type': 'FAQPage',

@@ -10,8 +10,8 @@ export const metadata: Metadata = {
   title: `EMI Calculator ${yr} — Calculate Loan EMI Online | Biddaro`,
   description: `Free online EMI calculator. Instantly calculate your monthly loan EMI, total interest and total payable for home, personal, business and construction loans in India. Adjust amount, rate and tenure.`,
   keywords: ['emi calculator', 'loan emi calculator', 'emi calculator india', 'home loan emi calculator', 'personal loan emi calculator', 'calculate loan emi online'],
-  alternates: { canonical: 'https://biddaro.com/loans/emi-calculator' },
-  openGraph: { title: `EMI Calculator ${yr} | Biddaro`, description: 'Calculate your loan EMI, total interest and payable instantly.', url: 'https://biddaro.com/loans/emi-calculator', type: 'website' },
+  alternates: { canonical: 'https://www.biddaro.com/loans/emi-calculator' },
+  openGraph: { title: `EMI Calculator ${yr} | Biddaro`, description: 'Calculate your loan EMI, total interest and payable instantly.', url: 'https://www.biddaro.com/loans/emi-calculator', type: 'website' },
 };
 
 const faqs = [
@@ -24,17 +24,17 @@ export default function EmiCalculatorPage() {
   const webAppSchema = {
     '@context': 'https://schema.org', '@type': 'WebApplication',
     name: 'Biddaro EMI Calculator', applicationCategory: 'FinanceApplication', operatingSystem: 'Web',
-    url: 'https://biddaro.com/loans/emi-calculator',
+    url: 'https://www.biddaro.com/loans/emi-calculator',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'INR' },
-    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
   };
   const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(f => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
   const breadcrumbSchema = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: 'EMI Calculator', item: 'https://biddaro.com/loans/emi-calculator' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: 'EMI Calculator', item: 'https://www.biddaro.com/loans/emi-calculator' },
     ],
   };
 

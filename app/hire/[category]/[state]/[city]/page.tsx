@@ -33,7 +33,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const title = `${cat.plural} in ${city.name}, ${loc.name} – Hire Local ${cat.name} Experts | Biddaro`;
   const description = `Looking for ${cat.plural.toLowerCase()} in ${city.name}? Post your ${cat.name.toLowerCase()} job free on Biddaro and receive bids from verified local contractors in ${city.name}, ${loc.name} within hours.`;
-  const url = `https://biddaro.com/hire/${cat.slug}/${loc.slug}/${city.slug}`;
+  const url = `https://www.biddaro.com/hire/${cat.slug}/${loc.slug}/${city.slug}`;
 
   return {
     title,
@@ -67,7 +67,7 @@ function JsonLd({
   loc: NonNullable<ReturnType<typeof getLocation>>;
   city: NonNullable<ReturnType<typeof getCity>>;
 }) {
-  const url = `https://biddaro.com/hire/${cat.slug}/${loc.slug}/${city.slug}`;
+  const url = `https://www.biddaro.com/hire/${cat.slug}/${loc.slug}/${city.slug}`;
   const faqs = cat.faqs.map((faq) => ({
     '@type': 'Question',
     name: faq.q.replace(/\{state\}/g, city.name),
@@ -82,10 +82,10 @@ function JsonLd({
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'Find Contractors', item: 'https://biddaro.com/hire' },
-        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://biddaro.com/hire/${cat.slug}` },
-        { '@type': 'ListItem', position: 4, name: loc.name, item: `https://biddaro.com/hire/${cat.slug}/${loc.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'Find Contractors', item: 'https://www.biddaro.com/hire' },
+        { '@type': 'ListItem', position: 3, name: cat.plural, item: `https://www.biddaro.com/hire/${cat.slug}` },
+        { '@type': 'ListItem', position: 4, name: loc.name, item: `https://www.biddaro.com/hire/${cat.slug}/${loc.slug}` },
         { '@type': 'ListItem', position: 5, name: city.name, item: url },
       ],
     },
@@ -94,7 +94,7 @@ function JsonLd({
       '@type': 'Service',
       name: `${cat.name} Services in ${city.name}`,
       description: cat.longDesc.replace(/\{state\}/g, city.name),
-      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+      provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
       areaServed: {
         '@type': 'City', name: city.name,
         containedInPlace: { '@type': 'State', name: loc.name },

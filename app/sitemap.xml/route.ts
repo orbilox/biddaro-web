@@ -3,7 +3,7 @@
  *
  * Serves the XML sitemap INDEX listing all 8 child sitemaps.
  * Submit this URL to Google Search Console:
- *   https://biddaro.com/sitemap.xml
+ *   https://www.biddaro.com/sitemap.xml
  *
  * Works in BOTH development and production (unlike app/sitemap.ts with
  * generateSitemaps() which only works after next build in production).

@@ -18,11 +18,11 @@ export async function generateMetadata(
   return {
     title: topic.metaTitle,
     description: topic.metaDescription,
-    alternates: { canonical: `https://biddaro.com/erp/faq/${slug}` },
+    alternates: { canonical: `https://www.biddaro.com/erp/faq/${slug}` },
     openGraph: {
       title: topic.metaTitle,
       description: topic.metaDescription,
-      url: `https://biddaro.com/erp/faq/${slug}`,
+      url: `https://www.biddaro.com/erp/faq/${slug}`,
     },
   };
 }
@@ -60,10 +60,10 @@ export default async function ErpFaqTopicPage(
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://biddaro.com/erp' },
-      { '@type': 'ListItem', position: 3, name: 'FAQ', item: 'https://biddaro.com/erp/faq' },
-      { '@type': 'ListItem', position: 4, name: topic.question, item: `https://biddaro.com/erp/faq/${slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://www.biddaro.com/erp' },
+      { '@type': 'ListItem', position: 3, name: 'FAQ', item: 'https://www.biddaro.com/erp/faq' },
+      { '@type': 'ListItem', position: 4, name: topic.question, item: `https://www.biddaro.com/erp/faq/${slug}` },
     ],
   };
 

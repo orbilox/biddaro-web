@@ -5,7 +5,7 @@ import { FileText, ChevronRight } from 'lucide-react';
 export const metadata: Metadata = {
   title: 'Terms of Service | Biddaro',
   description: 'Read Biddaro\'s Terms of Service governing your use of our construction marketplace platform. Covers accounts, job posting, bidding, payments, and more.',
-  alternates: { canonical: 'https://biddaro.com/terms' },
+  alternates: { canonical: 'https://www.biddaro.com/terms' },
   robots: { index: true, follow: true },
 };
 

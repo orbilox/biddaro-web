@@ -14,11 +14,11 @@ export const metadata: Metadata = {
     'Biddaro ERP plans',
     'construction software pricing India',
   ],
-  alternates: { canonical: 'https://biddaro.com/erp/pricing' },
+  alternates: { canonical: 'https://www.biddaro.com/erp/pricing' },
   openGraph: {
     title: 'Construction ERP Pricing | Biddaro',
     description: 'Transparent, module-based pricing for construction ERP. Start at $7.99/month. INR pricing available.',
-    url: 'https://biddaro.com/erp/pricing',
+    url: 'https://www.biddaro.com/erp/pricing',
   },
 };
 
@@ -119,9 +119,9 @@ export default function ErpPricingPage() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://biddaro.com/erp' },
-      { '@type': 'ListItem', position: 3, name: 'Pricing', item: 'https://biddaro.com/erp/pricing' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://www.biddaro.com/erp' },
+      { '@type': 'ListItem', position: 3, name: 'Pricing', item: 'https://www.biddaro.com/erp/pricing' },
     ],
   };
 

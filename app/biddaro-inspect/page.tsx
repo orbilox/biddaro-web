@@ -21,8 +21,8 @@ const SOFTWARE_APPLICATION_SCHEMA = {
   operatingSystem: 'Android, iOS, Web',
   description:
     'AI-powered construction inspection report software. Capture photos, voice notes, and observations on site — get a professional client-ready report in minutes.',
-  url: 'https://biddaro.com/biddaro-inspect',
-  screenshot: 'https://biddaro.com/og-inspect.png',
+  url: 'https://www.biddaro.com/biddaro-inspect',
+  screenshot: 'https://www.biddaro.com/og-inspect.png',
   offers: {
     '@type': 'Offer',
     price: '0',
@@ -39,7 +39,7 @@ const SOFTWARE_APPLICATION_SCHEMA = {
   provider: {
     '@type': 'Organization',
     name: 'Biddaro',
-    url: 'https://biddaro.com',
+    url: 'https://www.biddaro.com',
   },
 };
 
@@ -122,13 +122,13 @@ const BREADCRUMB_SCHEMA = {
       '@type': 'ListItem',
       position: 1,
       name: 'Home',
-      item: 'https://biddaro.com',
+      item: 'https://www.biddaro.com',
     },
     {
       '@type': 'ListItem',
       position: 2,
       name: 'Biddaro Inspect',
-      item: 'https://biddaro.com/biddaro-inspect',
+      item: 'https://www.biddaro.com/biddaro-inspect',
     },
   ],
 };

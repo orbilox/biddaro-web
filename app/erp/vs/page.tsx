@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   title: 'Biddaro ERP vs Competitors — Construction Software Comparisons',
   description:
     'Compare Biddaro ERP with Procore, Buildertrend, Fieldwire, and Excel. See which construction management software is right for your business and budget.',
-  alternates: { canonical: 'https://biddaro.com/erp/vs' },
+  alternates: { canonical: 'https://www.biddaro.com/erp/vs' },
   openGraph: {
     title: 'Biddaro ERP vs Competitors — Construction Software Comparisons',
     description: 'Detailed feature-by-feature comparisons of Biddaro ERP vs leading construction management software.',
-    url: 'https://biddaro.com/erp/vs',
+    url: 'https://www.biddaro.com/erp/vs',
   },
 };
 

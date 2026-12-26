@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title: 'Construction ERP for Every Business Type | Biddaro',
   description:
     'Biddaro ERP is purpose-built for home builders, civil contractors, MEP contractors, real estate developers, and renovation businesses. Find your industry and see how Biddaro helps.',
-  alternates: { canonical: 'https://biddaro.com/erp/for' },
+  alternates: { canonical: 'https://www.biddaro.com/erp/for' },
 };
 
 export default function ErpForHubPage() {

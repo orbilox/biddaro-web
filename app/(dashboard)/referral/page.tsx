@@ -62,7 +62,7 @@ export default function ReferralPage() {
   }, []);
 
   const referralLink = info
-    ? `${typeof window !== 'undefined' ? window.location.origin : 'https://biddaro.com'}/register?ref=${info.referralCode}`
+    ? `${typeof window !== 'undefined' ? window.location.origin : 'https://www.biddaro.com'}/register?ref=${info.referralCode}`
     : '';
 
   const handleCopy = async () => {

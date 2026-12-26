@@ -19,11 +19,11 @@ export async function generateMetadata({
   return {
     title: city.metaTitle,
     description: city.metaDescription,
-    alternates: { canonical: `https://biddaro.com/ask/city/${citySlug}` },
+    alternates: { canonical: `https://www.biddaro.com/ask/city/${citySlug}` },
     openGraph: {
       title: city.metaTitle,
       description: city.metaDescription,
-      url: `https://biddaro.com/ask/city/${citySlug}`,
+      url: `https://www.biddaro.com/ask/city/${citySlug}`,
       type: 'website',
     },
   };

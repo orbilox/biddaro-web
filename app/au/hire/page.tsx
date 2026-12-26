@@ -13,11 +13,11 @@ export const metadata: Metadata = {
     'plumbers near me Australia', 'electricians Australia', 'renovation contractors',
     'Biddaro marketplace Australia',
   ],
-  alternates: { canonical: 'https://biddaro.com/au/hire' },
+  alternates: { canonical: 'https://www.biddaro.com/au/hire' },
   openGraph: {
     title: 'Find Top Construction Contractors in Australia | Biddaro',
     description: 'Connect with 500+ verified contractors across all US states. Post a job free today.',
-    url: 'https://biddaro.com/au/hire',
+    url: 'https://www.biddaro.com/au/hire',
     type: 'website',
   },
 };
@@ -29,15 +29,15 @@ function JsonLd() {
       '@type': 'WebPage',
       name: 'Find Construction Contractors in Australia',
       description: 'Browse contractors by category and location across the Australia.',
-      url: 'https://biddaro.com/au/hire',
+      url: 'https://www.biddaro.com/au/hire',
     },
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'Australia', item: 'https://biddaro.com/au' },
-        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://biddaro.com/au/hire' },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'Australia', item: 'https://www.biddaro.com/au' },
+        { '@type': 'ListItem', position: 3, name: 'Find Contractors', item: 'https://www.biddaro.com/au/hire' },
       ],
     },
   ];

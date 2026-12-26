@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title, description: desc,
     keywords: [`${svc.name} cost Singapore`, `${svc.name} rates 2026`, `${svc.name} cost per sqft Singapore`, 'SGD construction cost'],
-    alternates: { canonical: `https://biddaro.com/sg/cost/${svc.slug}` },
-    openGraph: { title, description: desc, url: `https://biddaro.com/sg/cost/${svc.slug}`, type: 'website' },
+    alternates: { canonical: `https://www.biddaro.com/sg/cost/${svc.slug}` },
+    openGraph: { title, description: desc, url: `https://www.biddaro.com/sg/cost/${svc.slug}`, type: 'website' },
   };
 }
 
@@ -33,9 +33,9 @@ export default function SGCostServicePage({ params }: Props) {
   const schema = [
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-        { '@type': 'ListItem', position: 2, name: 'SG Cost Guides', item: 'https://biddaro.com/sg/cost' },
-        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://biddaro.com/sg/cost/${svc.slug}` },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+        { '@type': 'ListItem', position: 2, name: 'SG Cost Guides', item: 'https://www.biddaro.com/sg/cost' },
+        { '@type': 'ListItem', position: 3, name: svc.name, item: `https://www.biddaro.com/sg/cost/${svc.slug}` },
       ],
     },
     { '@context': 'https://schema.org', '@type': 'FAQPage',

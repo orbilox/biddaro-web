@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   title: 'Construction Cost Guide Singapore 2026 \u2013 Rates & Estimates | Biddaro',
   description: 'Accurate construction cost guides for Singapore 2026. Find out how much HDB renovation, condo renovation, plumbing, painting, flooring, electrical work costs in your district.',
   keywords: ['construction cost Singapore', 'HDB renovation cost per sqft', 'plumber rates Singapore', 'painting cost Singapore', 'renovation cost Singapore 2026'],
-  alternates: { canonical: 'https://biddaro.com/sg/cost' },
+  alternates: { canonical: 'https://www.biddaro.com/sg/cost' },
   openGraph: {
     title: 'Construction Cost Guide Singapore 2026 | Biddaro',
     description: 'Detailed cost breakdowns for every construction service across Singapore.',
-    url: 'https://biddaro.com/sg/cost', type: 'website',
+    url: 'https://www.biddaro.com/sg/cost', type: 'website',
   },
 };
 
@@ -21,15 +21,15 @@ function JsonLd() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-          { '@type': 'ListItem', position: 2, name: 'Singapore', item: 'https://biddaro.com/sg' },
-          { '@type': 'ListItem', position: 3, name: 'Cost Guides', item: 'https://biddaro.com/sg/cost' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+          { '@type': 'ListItem', position: 2, name: 'Singapore', item: 'https://www.biddaro.com/sg' },
+          { '@type': 'ListItem', position: 3, name: 'Cost Guides', item: 'https://www.biddaro.com/sg/cost' },
         ],
       },
       { '@context': 'https://schema.org', '@type': 'WebPage',
         name: 'Construction Cost Guide Singapore 2026',
         description: 'Comprehensive construction cost guide for all Singapore districts and regions.',
-        url: 'https://biddaro.com/sg/cost',
+        url: 'https://www.biddaro.com/sg/cost',
       },
     ]) }} />
   );

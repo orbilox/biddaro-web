@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   title: 'Construction Cost Guide Australia 2026 – Rates & Estimates | Biddaro',
   description: 'Accurate construction cost guides for Australia 2026. Find out how much house construction, plumbing, painting, flooring, electrical work costs in your city.',
   keywords: ['construction cost Australia', 'house construction cost per sq ft', 'plumber rates Australia', 'painting cost Australia', 'renovation cost Australia 2026'],
-  alternates: { canonical: 'https://biddaro.com/au/cost' },
+  alternates: { canonical: 'https://www.biddaro.com/au/cost' },
   openGraph: {
     title: 'Construction Cost Guide Australia 2026 | Biddaro',
     description: 'Detailed cost breakdowns for every construction service across the Australia.',
-    url: 'https://biddaro.com/au/cost', type: 'website',
+    url: 'https://www.biddaro.com/au/cost', type: 'website',
   },
 };
 
@@ -21,15 +21,15 @@ function JsonLd() {
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-          { '@type': 'ListItem', position: 2, name: 'Australia', item: 'https://biddaro.com/au' },
-          { '@type': 'ListItem', position: 3, name: 'Cost Guides', item: 'https://biddaro.com/au/cost' },
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+          { '@type': 'ListItem', position: 2, name: 'Australia', item: 'https://www.biddaro.com/au' },
+          { '@type': 'ListItem', position: 3, name: 'Cost Guides', item: 'https://www.biddaro.com/au/cost' },
         ],
       },
       { '@context': 'https://schema.org', '@type': 'WebPage',
         name: 'Construction Cost Guide Australia 2026',
         description: 'Comprehensive construction cost guide for all US cities and states.',
-        url: 'https://biddaro.com/au/cost',
+        url: 'https://www.biddaro.com/au/cost',
       },
     ]) }} />
   );

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://biddaro.com'),
+  metadataBase: new URL('https://www.biddaro.com'),
   title: {
     template: '%s | Biddaro ERP',
     default: 'Construction ERP Software for Contractors & Builders | Biddaro',

@@ -80,8 +80,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `best loan interest rate ${city.toLowerCase()} ${yr}`,
       `loan eligibility ${city.toLowerCase()}`,
     ],
-    alternates: { canonical: `https://biddaro.com/loans/city/${cityData.slug}` },
-    openGraph: { title, description, url: `https://biddaro.com/loans/city/${cityData.slug}`, type: 'website' },
+    alternates: { canonical: `https://www.biddaro.com/loans/city/${cityData.slug}` },
+    openGraph: { title, description, url: `https://www.biddaro.com/loans/city/${cityData.slug}`, type: 'website' },
   };
 }
 
@@ -102,9 +102,9 @@ export default function LoansCityHubPage({ params }: Props) {
   const breadcrumbSchema = {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: `Loans in ${city}`, item: `https://biddaro.com/loans/city/${cityData.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: `Loans in ${city}`, item: `https://www.biddaro.com/loans/city/${cityData.slug}` },
     ],
   };
   const faqSchema = {
@@ -119,19 +119,19 @@ export default function LoansCityHubPage({ params }: Props) {
       item: {
         '@type': 'FinancialProduct',
         name: `${loan.name} in ${city}`,
-        url: `https://biddaro.com/loans/${loan.slug}/${cityData.slug}`,
+        url: `https://www.biddaro.com/loans/${loan.slug}/${cityData.slug}`,
         annualPercentageRate: loan.interestRateRaw,
         amount: { '@type': 'MonetaryAmount', minValue: loan.minAmountRaw, maxValue: loan.maxAmountRaw, currency: 'INR' },
-        provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+        provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
       },
     })),
   };
   const financialServiceSchema = {
     '@context': 'https://schema.org', '@type': 'FinancialService',
     name: `Biddaro Loans — ${city}`,
-    url: `https://biddaro.com/loans/city/${cityData.slug}`,
+    url: `https://www.biddaro.com/loans/city/${cityData.slug}`,
     areaServed: { '@type': 'City', name: city, containedInPlace: { '@type': 'State', name: state.name, containedInPlace: { '@type': 'Country', name: 'India' } } },
-    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
   };
 
   return (

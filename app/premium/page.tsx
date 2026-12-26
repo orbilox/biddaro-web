@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   title: 'Premium Contractor Profile — Unlock Big Projects',
   description:
     'Biddaro Premium gives contractors priority access to government & corporate projects, 5× profile visibility, AI recommendation boosts, lower commission fees, and a verified premium badge.',
-  alternates: { canonical: 'https://biddaro.com/premium' },
+  alternates: { canonical: 'https://www.biddaro.com/premium' },
 };
 
 // ─── Data ─────────────────────────────────────────────────────────────────────
@@ -174,7 +174,7 @@ export default function PremiumPage() {
           priceCurrency: 'USD',
           price: p.id === 'monthly' ? '29' : p.id === 'quarterly' ? '69' : '249',
           billingIncrement: p.id === 'monthly' ? 'P1M' : p.id === 'quarterly' ? 'P3M' : 'P1Y',
-          url: 'https://biddaro.com/premium',
+          url: 'https://www.biddaro.com/premium',
         })),
       },
       {

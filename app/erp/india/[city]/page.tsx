@@ -25,11 +25,11 @@ export async function generateMetadata(
       `contractor software ${city.name}`,
       `construction project management ${city.name}`,
     ],
-    alternates: { canonical: `https://biddaro.com/erp/india/${slug}` },
+    alternates: { canonical: `https://www.biddaro.com/erp/india/${slug}` },
     openGraph: {
       title: `Construction Management Software in ${city.name} | Biddaro ERP`,
       description: `Manage construction sites, track labor, and run BOQ/DPR workflows for projects in ${city.name}. INR pricing for Indian contractors.`,
-      url: `https://biddaro.com/erp/india/${slug}`,
+      url: `https://www.biddaro.com/erp/india/${slug}`,
     },
   };
 }
@@ -75,10 +75,10 @@ export default async function ErpIndiaCityPage(
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://biddaro.com/erp' },
-      { '@type': 'ListItem', position: 3, name: 'India', item: 'https://biddaro.com/erp/india' },
-      { '@type': 'ListItem', position: 4, name: city.name, item: `https://biddaro.com/erp/india/${slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'ERP', item: 'https://www.biddaro.com/erp' },
+      { '@type': 'ListItem', position: 3, name: 'India', item: 'https://www.biddaro.com/erp/india' },
+      { '@type': 'ListItem', position: 4, name: city.name, item: `https://www.biddaro.com/erp/india/${slug}` },
     ],
   };
 

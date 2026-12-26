@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { INSPECT_FAQS } from '@/lib/inspect-seo-data';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://biddaro.com'),
+  metadataBase: new URL('https://www.biddaro.com'),
   title: 'Property Snagging Software UAE — Inspection Reports for Dubai Contractors | Biddaro',
   description:
     'AI-powered snagging and inspection report software for UAE contractors, property consultants and handover teams. Generate professional snag lists and defect reports for Dubai, Abu Dhabi and across the UAE.',
@@ -19,11 +19,11 @@ export const metadata: Metadata = {
     'building defect report UAE',
     'inspection software Abu Dhabi',
   ],
-  alternates: { canonical: 'https://biddaro.com/biddaro-inspect/uae' },
+  alternates: { canonical: 'https://www.biddaro.com/biddaro-inspect/uae' },
   openGraph: {
     title: 'Property Snagging Software UAE — Biddaro Inspect',
     description: 'Generate professional snag lists and handover reports for UAE properties in minutes.',
-    url: 'https://biddaro.com/biddaro-inspect/uae',
+    url: 'https://www.biddaro.com/biddaro-inspect/uae',
     siteName: 'Biddaro',
     type: 'website',
   },
@@ -49,9 +49,9 @@ const breadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://biddaro.com' },
-    { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://biddaro.com/biddaro-inspect' },
-    { '@type': 'ListItem', position: 3, name: 'UAE', item: 'https://biddaro.com/biddaro-inspect/uae' },
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.biddaro.com' },
+    { '@type': 'ListItem', position: 2, name: 'Inspect AI', item: 'https://www.biddaro.com/biddaro-inspect' },
+    { '@type': 'ListItem', position: 3, name: 'UAE', item: 'https://www.biddaro.com/biddaro-inspect/uae' },
   ],
 };
 

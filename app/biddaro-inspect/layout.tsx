@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://biddaro.com'),
+  metadataBase: new URL('https://www.biddaro.com'),
   title: 'Biddaro Inspect — AI-Powered Inspection Reports for Construction Teams',
   description:
     'Turn field photos, voice notes, and site observations into professional inspection reports in minutes. Biddaro Inspect uses AI to write reports in your exact format — Word and PDF export.',
@@ -15,11 +15,11 @@ export const metadata: Metadata = {
     'building inspection report app',
     'construction site report automation',
   ],
-  alternates: { canonical: 'https://biddaro.com/biddaro-inspect' },
+  alternates: { canonical: 'https://www.biddaro.com/biddaro-inspect' },
   openGraph: {
     title: 'Biddaro Inspect — Site data in. Client report out.',
     description: 'AI-powered inspection report software for construction, engineering, and property teams. 80% less time on reports.',
-    url: 'https://biddaro.com/biddaro-inspect',
+    url: 'https://www.biddaro.com/biddaro-inspect',
     siteName: 'Biddaro',
     type: 'website',
   },

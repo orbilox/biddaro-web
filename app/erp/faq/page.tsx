@@ -8,11 +8,11 @@ export const metadata: Metadata = {
   title: 'Construction ERP FAQ — Common Questions Answered | Biddaro',
   description:
     'Answers to the most common questions about construction ERP software — what it is, how it works, what it costs, and how to choose the right platform for your construction business.',
-  alternates: { canonical: 'https://biddaro.com/erp/faq' },
+  alternates: { canonical: 'https://www.biddaro.com/erp/faq' },
   openGraph: {
     title: 'Construction ERP FAQ | Biddaro',
     description: 'Common questions about construction ERP software answered — for contractors, builders, and developers.',
-    url: 'https://biddaro.com/erp/faq',
+    url: 'https://www.biddaro.com/erp/faq',
   },
 };
 

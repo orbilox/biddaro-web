@@ -17,12 +17,12 @@ export const metadata: Metadata = {
     'best loan india 2025',
     'bank vs nbfc which is better',
   ],
-  alternates: { canonical: 'https://biddaro.com/loans/compare' },
+  alternates: { canonical: 'https://www.biddaro.com/loans/compare' },
   openGraph: {
     title: 'Loan Comparison India 2025 — Find the Right Loan for You | Biddaro',
     description:
       'Honest side-by-side loan comparisons. Interest rates, eligibility, approval speed — no bias, just facts.',
-    url: 'https://biddaro.com/loans/compare',
+    url: 'https://www.biddaro.com/loans/compare',
     type: 'website',
     siteName: 'Biddaro',
   },
@@ -37,9 +37,9 @@ export default function LoanCompareIndexPage() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home',  item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: 'Compare Loans', item: 'https://biddaro.com/loans/compare' },
+      { '@type': 'ListItem', position: 1, name: 'Home',  item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans', item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: 'Compare Loans', item: 'https://www.biddaro.com/loans/compare' },
     ],
   };
 

@@ -47,11 +47,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       `${loan.name.toLowerCase()} ${state.capital}`,
       `best ${loan.name.toLowerCase()} ${state.name}`,
     ],
-    alternates: { canonical: `https://biddaro.com/loans/${loan.slug}/state/${state.slug}` },
+    alternates: { canonical: `https://www.biddaro.com/loans/${loan.slug}/state/${state.slug}` },
     openGraph: {
       title,
       description: desc,
-      url: `https://biddaro.com/loans/${loan.slug}/state/${state.slug}`,
+      url: `https://www.biddaro.com/loans/${loan.slug}/state/${state.slug}`,
       type: 'website',
     },
   };
@@ -71,10 +71,10 @@ export default function LoanStateHubPage({ params }: Props) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home',             item: 'https://biddaro.com' },
-      { '@type': 'ListItem', position: 2, name: 'Loans',            item: 'https://biddaro.com/loans' },
-      { '@type': 'ListItem', position: 3, name: loan.name,          item: `https://biddaro.com/loans/${loan.slug}` },
-      { '@type': 'ListItem', position: 4, name: state.name,         item: `https://biddaro.com/loans/${loan.slug}/state/${state.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home',             item: 'https://www.biddaro.com' },
+      { '@type': 'ListItem', position: 2, name: 'Loans',            item: 'https://www.biddaro.com/loans' },
+      { '@type': 'ListItem', position: 3, name: loan.name,          item: `https://www.biddaro.com/loans/${loan.slug}` },
+      { '@type': 'ListItem', position: 4, name: state.name,         item: `https://www.biddaro.com/loans/${loan.slug}/state/${state.slug}` },
     ],
   };
 
@@ -83,11 +83,11 @@ export default function LoanStateHubPage({ params }: Props) {
     '@type': 'FinancialProduct',
     name: `Biddaro ${loan.name} — ${state.name}`,
     description: `${loan.name} in ${state.name} at ${loan.interestRate} starting rate. Apply online and get approval in 5 working days.`,
-    url: `https://biddaro.com/loans/${loan.slug}/state/${state.slug}`,
+    url: `https://www.biddaro.com/loans/${loan.slug}/state/${state.slug}`,
     interestRate: loan.interestRateRaw / 12,
     annualPercentageRate: loan.interestRateRaw,
     amount: { '@type': 'MonetaryAmount', minValue: loan.minAmountRaw, maxValue: loan.maxAmountRaw, currency: 'INR' },
-    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://biddaro.com' },
+    provider: { '@type': 'Organization', name: 'Biddaro', url: 'https://www.biddaro.com' },
     areaServed: {
       '@type': 'State',
       name: state.name,
@@ -98,7 +98,7 @@ export default function LoanStateHubPage({ params }: Props) {
       price: '100',
       priceCurrency: 'INR',
       availability: 'https://schema.org/InStock',
-      url: 'https://biddaro.com/loan-apply',
+      url: 'https://www.biddaro.com/loan-apply',
     },
   };
 
