@@ -176,8 +176,6 @@ function buildStaticSitemap(): SitemapEntry[] {
     entry('/ask',            0.9,  'weekly'),
     entry('/blog',           0.9,  'weekly'),
     entry('/open-jobs',      0.85, 'hourly'),
-    entry('/register',       0.9,  'monthly'),
-    entry('/login',          0.6,  'monthly'),
     entry('/about',          0.7,  'monthly'),
     entry('/pricing',        0.8,  'monthly'),
     entry('/premium',        0.85, 'monthly'),

@@ -2,6 +2,13 @@ import React from 'react';
 import Link from 'next/link';
 import { HardHat } from 'lucide-react';
 import { ROUTES } from '@/lib/constants';
+import type { Metadata } from 'next';
+
+// Auth screens are thin, duplicated pages with no search value — keep them out
+// of the index (they were previously sitemap-listed, which caused soft 404s).
+export const metadata: Metadata = {
+  robots: { index: false, follow: true },
+};
 
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
   return (
